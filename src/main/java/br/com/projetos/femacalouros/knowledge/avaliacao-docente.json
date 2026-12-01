@@ -1,0 +1,61 @@
+{
+  "id": "avaliacao-docente",
+  "titulo": "Avaliação Docente no Portal Acadêmico",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico da FEMA",
+  "perguntasFrequentes": [
+    "Como fazer a avaliação docente na FEMA?",
+    "Onde encontro a Avaliação Docente no Portal Acadêmico?",
+    "Como avaliar meus professores na FEMA?",
+    "O que preciso responder na avaliação docente?",
+    "Posso escrever um comentário sobre a didática do professor?",
+    "Quando a avaliação docente fica disponível?",
+    "A avaliação docente é obrigatória?",
+    "Preciso avaliar todos os professores?",
+    "Com quem posso falar se não conseguir acessar a avaliação docente?"
+  ],
+  "resposta": "Para realizar a Avaliação Docente, acesse o Portal Acadêmico da FEMA e abra a opção 'Avaliação Docente' quando ela estiver disponível. Responda ao questionário referente a cada professor. Ao final, há um espaço para registrar um comentário geral sobre o docente ou sua didática. Segundo a orientação fornecida para este cadastro, a avaliação é disponibilizada no final do ano e deve ser respondida; essas condições ainda precisam ser confirmadas em fonte institucional específica.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "Localizar e selecionar a opção 'Avaliação Docente'.",
+    "Responder ao questionário de avaliação referente a cada professor.",
+    "Ao final, utilizar o campo de texto para registrar, se desejar, uma observação geral sobre o professor ou sua didática.",
+    "Verificar se todas as avaliações necessárias foram respondidas e seguir o procedimento de conclusão indicado pelo próprio portal."
+  ],
+  "requisitos": [
+    "Acessar a funcionalidade durante o período em que estiver disponível no Portal Acadêmico."
+  ],
+  "regrasInformadas": [
+    {
+      "descricao": "A Avaliação Docente fica disponível no final do ano.",
+      "situacaoVerificacao": "pendente",
+      "origem": "Orientação fornecida durante o levantamento; período exato não confirmado em documento institucional."
+    },
+    {
+      "descricao": "O preenchimento da Avaliação Docente é obrigatório.",
+      "situacaoVerificacao": "pendente",
+      "origem": "Orientação fornecida durante o levantamento; obrigatoriedade não confirmada em regulamento ou comunicado institucional."
+    }
+  ],
+  "observacoes": [
+    "O questionário é respondido conforme cada professor.",
+    "Há um campo para comentário geral sobre o professor ou sua didática ao final da avaliação.",
+    "O período de abertura e o prazo final não foram informados com datas específicas.",
+    "Não foram fornecidos detalhes sobre o botão de envio ou confirmação final da avaliação."
+  ],
+  "links": [],
+  "setorResponsavel": "Seção de Alunos",
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA - Avaliação Docente",
+    "tipo": "Página institucional indicada no levantamento",
+    "url": null,
+    "dataVerificacao": null
+  },
+  "pendenciasVerificacao": [
+    "Confirmar oficialmente o período de abertura e encerramento da Avaliação Docente.",
+    "Confirmar a obrigatoriedade da avaliação e se há alguma condição ou exceção.",
+    "Confirmar o procedimento de envio ou conclusão do questionário.",
+    "Registrar o link da página institucional e a data da verificação."
+  ],
+  "publicado": false
+}
