@@ -1,0 +1,57 @@
+{
+  "id": "autorizacao-consulta-informacoes-academicas",
+  "titulo": "Autorização de pessoas para consulta de informações acadêmicas",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Como autorizar uma pessoa a consultar minhas informações acadêmicas na FEMA?",
+    "Onde cadastro uma pessoa autorizada no Portal Acadêmico?",
+    "Como desautorizar uma pessoa no Portal Acadêmico?",
+    "Como autorizar novamente alguém que foi desautorizado?",
+    "O que significa o ícone de check verde na lista de pessoas autorizadas?",
+    "O que significa o X vermelho na lista de pessoas autorizadas?",
+    "Posso alterar a autorização de uma pessoa para consultar meus dados acadêmicos?"
+  ],
+  "resposta": "No Portal Acadêmico da FEMA, o estudante pode autorizar uma pessoa a consultar suas informações acadêmicas. Para cadastrar a autorização, acesse a opção Autorizar Pessoas, informe o nome completo da pessoa e selecione Gravar. Na lista apresentada, o ícone de check verde indica uma pessoa autorizada: ao clicar nele, a autorização é desativada. Quando a pessoa estiver desautorizada, será exibido um X vermelho, no qual é possível clicar para autorizar novamente.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "Localizar e selecionar a opção Autorizar Pessoas no menu Acadêmico.",
+    "Digitar o nome completo da pessoa que poderá consultar as informações acadêmicas.",
+    "Selecionar Gravar para cadastrar a pessoa autorizada.",
+    "Consultar a lista para verificar o estado da autorização.",
+    "Para desautorizar alguém, clicar no ícone de check verde ao lado do nome.",
+    "Para autorizar novamente, clicar no ícone de X vermelho ao lado do nome."
+  ],
+  "requisitos": [
+    "Informar o nome completo da pessoa que será autorizada."
+  ],
+  "estadosAutorizacao": [
+    {
+      "estado": "AUTORIZADA",
+      "indicadorVisual": "check verde",
+      "acaoAoClicar": "Desautorizar a pessoa"
+    },
+    {
+      "estado": "DESAUTORIZADA",
+      "indicadorVisual": "X vermelho",
+      "acaoAoClicar": "Autorizar novamente a pessoa"
+    }
+  ],
+  "observacoes": [
+    "A tela permite alterar o estado da autorização de pessoas já cadastradas.",
+    "Não foram informadas exceções ao procedimento.",
+    "As capturas não mostram procedimentos adicionais de verificação de identidade nem quais dados específicos podem ser consultados."
+  ],
+  "links": [],
+  "setorResponsavel": "Seção de Alunos",
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA - Autorizar Pessoas",
+    "tipo": "Página institucional",
+    "url": null,
+    "dataVerificacao": null,
+    "evidencia": "Capturas de tela da funcionalidade Autorizar Pessoas no Portal Acadêmico da FEMA"
+  },
+  "publicado": false
+}
+
+
