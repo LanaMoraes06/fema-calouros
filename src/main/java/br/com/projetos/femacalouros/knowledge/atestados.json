@@ -1,0 +1,46 @@
+{
+  "id": "atestados-atividades",
+  "titulo": "Atestados e entrega de atividades durante afastamento",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Como acessar a aba Atestados no Portal Acadêmico da FEMA?",
+    "Como entregar atividades durante um afastamento por atestado?",
+    "Como funciona a aba Atestados da FEMA?",
+    "Preciso protocolar o atestado antes de acessar a aba Atestados?",
+    "Onde devo protocolar meu atestado?",
+    "Qual é o prazo para entregar atividades durante o atestado?",
+    "O professor pode recusar uma atividade enviada durante o atestado?",
+    "A aba Atestados é liberada para afastamentos de quantos dias?",
+    "Onde buscar ajuda com os atestados no Portal Acadêmico?"
+  ],
+  "resposta": "Conforme as orientações registradas, a aba Atestados do Portal Acadêmico da FEMA é utilizada para o envio de atividades solicitadas pelos professores durante o período de afastamento. Para a liberação dessa funcionalidade, o atestado deve ter duração superior a 12 dias e ter sido previamente protocolado pelo sistema 1Doc, na opção relacionada a atestados. As atividades solicitadas devem ser enviadas até o término do período coberto pelo atestado. Após o envio, o professor pode aceitar ou não a atividade apresentada.",
+  "passos": [
+    "Protocolar previamente o atestado pelo sistema 1Doc, na opção destinada a atestados.",
+    "Após a liberação da funcionalidade, acessar o Portal Acadêmico da FEMA.",
+    "No menu Acadêmico, selecionar Atestados.",
+    "Consultar as atividades solicitadas pelos professores durante o afastamento.",
+    "Enviar as atividades solicitadas até o término do período do atestado.",
+    "Acompanhar a avaliação das atividades pelo professor, que poderá aceitá-las ou não."
+  ],
+  "requisitos": [
+    "Segundo a orientação registrada, o atestado deve ter duração superior a 12 dias para que a aba seja liberada.",
+    "O atestado deve ser protocolado previamente no sistema 1Doc.",
+    "As atividades solicitadas devem ser entregues até o término do atestado."
+  ],
+  "observacoes": [
+    "A regra informada foi 'superior a 12 dias', ou seja, mais de 12 dias; o tratamento de atestados de exatamente 12 dias ainda precisa ser confirmado institucionalmente.",
+    "O professor pode aceitar ou não as atividades enviadas.",
+    "A captura da página Atestados exibe um link intitulado 'TUTORIAL - Licenças Gestante / Saúde', mas o conteúdo desse tutorial não foi fornecido nem analisado.",
+    "Os detalhes do procedimento no 1Doc, as condições de liberação da aba e os critérios de avaliação das atividades precisam de confirmação em orientação institucional oficial."
+  ],
+  "links": [],
+  "setorResponsavel": "Seção de Alunos",
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA - Atestados",
+    "tipo": "Página institucional e orientação relatada pela estudante",
+    "url": null,
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
