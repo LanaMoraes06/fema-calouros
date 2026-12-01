@@ -1,0 +1,73 @@
+{
+  "id": "atividades-complementares",
+  "titulo": "Protocolo de Atividades Complementares no Portal Acadêmico",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico da FEMA",
+  "perguntasFrequentes": [
+    "Como protocolar uma atividade complementar na FEMA?",
+    "Como cadastrar um certificado de atividade complementar?",
+    "Onde encontro a aba de Atividades Complementares?",
+    "Como anexar o comprovante de uma atividade complementar?",
+    "Como saber se minha atividade complementar foi deferida?",
+    "O que significa aguardando envio do comprovante da atividade?",
+    "O que significa aguardando deferimento da atividade?",
+    "Atividades realizadas na própria FEMA precisam ser protocoladas?",
+    "Posso usar um certificado obtido antes de entrar na faculdade?",
+    "Quanto tempo demora a análise de uma atividade complementar?",
+    "Onde posso pedir ajuda para protocolar atividades complementares?"
+  ],
+  "resposta": "Para protocolar uma atividade complementar, acesse o Portal Acadêmico da FEMA, entre na opção 'Atividades Complementares' e selecione 'Protocolar Atividade'. Na tela de envio, clique em 'Incluir nova atividade', escolha o tipo de atividade e preencha a data do certificado ou atividade, o nome do evento, a instituição ou local, o período do evento e a carga horária. Clique em 'Gravar Atividade'. Depois, localize o registro e anexe o comprovante ou certificado para encaminhá-lo à análise. A situação da atividade poderá ser acompanhada na própria página.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "Abrir a opção 'Atividades Complementares' no menu acadêmico.",
+    "Selecionar 'Protocolar Atividade'.",
+    "Consultar a lista das atividades já registradas e clicar em 'Incluir nova atividade'.",
+    "Selecionar o tipo de atividade e preencher 'Data do Certificado/Atividade', 'Nome do Evento', 'Nome da Instituição/Local', 'Período do Evento' e 'Carga Horária'.",
+    "Clicar em 'Gravar Atividade'.",
+    "Localizar a atividade registrada e utilizar a opção de envio de comprovante para anexar o certificado.",
+    "Acompanhar o status até que a atividade seja deferida ou indeferida."
+  ],
+  "requisitos": [
+    "Informar corretamente os dados exigidos no cadastro da atividade.",
+    "Anexar o comprovante ou certificado após gravar o cadastro para que a atividade possa ser analisada."
+  ],
+  "statusPossiveis": [
+    "Aguardando o envio do arquivo de comprovante da Atividade",
+    "Aguardando Deferimento da Atividade",
+    "Deferida",
+    "Indeferida"
+  ],
+  "regrasInformadas": [
+    {
+      "descricao": "Atividades realizadas pela própria FEMA seriam registradas automaticamente, sem necessidade de protocolo manual pelo estudante.",
+      "situacaoVerificacao": "pendente",
+      "origem": "Orientação relatada pela responsável pelo levantamento; não demonstrada nas capturas de tela."
+    },
+    {
+      "descricao": "Certificados de atividades realizadas até dois anos antes do ingresso na faculdade seriam aceitos para protocolo.",
+      "situacaoVerificacao": "pendente",
+      "origem": "Orientação relatada pela responsável pelo levantamento; não demonstrada nas capturas de tela."
+    }
+  ],
+  "observacoes": [
+    "Na tela de cadastro, há orientação para não utilizar aspas nos textos e inserir apenas números na carga horária, com ponto em vez de vírgula para valores decimais.",
+    "Os limites de carga horária podem variar conforme o tipo de atividade selecionado. A captura mostra, como exemplo de categoria, um limite de 30 horas; não se deve generalizá-lo para todas as atividades.",
+    "A análise pode levar alguns dias ou semanas, conforme relato fornecido; nenhum prazo oficial foi identificado nas capturas.",
+    "O cadastro da atividade e o envio do certificado são etapas distintas."
+  ],
+  "links": [],
+  "setorResponsavel": "Seção de Alunos",
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA - Atividades Complementares / Envio de Atividades Complementares",
+    "tipo": "Página institucional e capturas de tela fornecidas",
+    "url": null,
+    "dataVerificacao": null
+  },
+  "pendenciasVerificacao": [
+    "Confirmar oficialmente a regra de lançamento automático de eventos promovidos pela FEMA.",
+    "Confirmar oficialmente se são aceitos certificados de até dois anos anteriores ao ingresso e quais condições se aplicam.",
+    "Confirmar se há prazo formal de análise dos protocolos e regras sobre limites por categoria.",
+    "Registrar o link oficial da página e a data de verificação das orientações."
+  ],
+  "publicado": false
+}
