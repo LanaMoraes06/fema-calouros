@@ -1,0 +1,63 @@
+{
+  "id": "atendimento-psicologico",
+  "titulo": "Atendimento Psicológico da FEMA",
+  "categoria": "Apoio Estudantil",
+  "sistema": "Portal Acadêmico",
+
+  "perguntasFrequentes": [
+    "Como agendar atendimento psicológico na FEMA?",
+    "Onde fica o atendimento psicológico?",
+    "A FEMA oferece atendimento psicológico?",
+    "Qual é o contato da psicóloga da FEMA?",
+    "Quem realiza os atendimentos psicológicos?",
+    "Como encontrar o atendimento psicológico no Portal Acadêmico?"
+  ],
+
+  "resposta": "A FEMA oferece atendimento psicológico na sala 4C, localizada no bloco 11, na modalidade de plantão. Os atendimentos são realizados pela psicóloga Camila Dutra Cardoso. Para consultar as informações, acesse o Portal Acadêmico e selecione a opção Atendimento Psicológico. O agendamento pode ser realizado pelo telefone (18) 99633-8774 ou pelo e-mail psicocamiladutra@gmail.com.",
+
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "Localizar a opção Atendimento Psicológico no menu Acadêmico.",
+    "Consultar as informações disponibilizadas na página.",
+    "Entrar em contato com a profissional pelos canais informados para realizar o agendamento."
+  ],
+
+  "requisitos": [
+    "Realizar o agendamento pelos contatos indicados."
+  ],
+
+  "observacoes": [
+    "O atendimento ocorre na modalidade de plantão.",
+    "O horário específico de atendimento não foi informado no material consultado.",
+    "A obrigatoriedade do agendamento prévio deve ser confirmada com a instituição."
+  ],
+
+  "local": {
+    "bloco": "11",
+    "sala": "4C"
+  },
+
+  "contatos": [
+    {
+      "tipo": "telefone",
+      "valor": "(18) 99633-8774"
+    },
+    {
+      "tipo": "email",
+      "valor": "psicocamiladutra@gmail.com"
+    }
+  ],
+
+  "links": [],
+  "setorResponsavel": "Atendimento Psicológico",
+
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA - Atendimento Psicológico",
+    "tipo": "Página institucional",
+    "url": null,
+    "dataVerificacao": null
+  },
+
+  "publicado": false
+}
+
