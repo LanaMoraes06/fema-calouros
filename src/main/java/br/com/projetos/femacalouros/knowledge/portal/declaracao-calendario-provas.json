@@ -1,0 +1,59 @@
+{
+  "id": "declaracao-calendario-provas",
+  "titulo": "Emissão da Declaração de Calendário de Provas",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Como emitir a declaração de calendário de provas da FEMA?",
+    "Onde encontro a declaração de provas no Portal Acadêmico?",
+    "Como comprovar no trabalho que tenho prova na faculdade?",
+    "Como pedir para sair mais cedo do trabalho em dia de prova?",
+    "Preciso pedir assinatura do professor na declaração de provas?",
+    "Como imprimir ou salvar a declaração de calendário de provas?",
+    "O que aparece na declaração de calendário de provas?",
+    "Para que serve a declaração de calendário de provas?"
+  ],
+  "resposta": "O estudante pode acessar a opção 'Declaração Calendário de Provas' no Portal Acadêmico da FEMA para visualizar uma declaração com informações sobre seu curso e as avaliações das disciplinas. Na página, é possível usar o botão 'Imprimir' para imprimir o documento ou salvá-lo em PDF pelo navegador. Conforme o procedimento relatado, o estudante deve solicitar a assinatura do professor responsável pela prova e apresentar a declaração ao empregador quando precisar justificar a necessidade de sair mais cedo do trabalho em dia de avaliação. A aceitação do documento e a liberação antecipada dependem das regras aplicáveis no local de trabalho; a declaração, por si só, não garante a dispensa.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "Selecionar 'Declaração Calendário de Provas' no menu lateral.",
+    "Conferir os dados e as informações de avaliações exibidos na declaração.",
+    "Clicar em 'Imprimir' para imprimir o documento ou usar a opção do navegador para salvar como PDF, se disponível.",
+    "Solicitar a assinatura do professor responsável pela prova, conforme o procedimento informado.",
+    "Apresentar a declaração ao empregador para solicitar a saída antecipada no dia da prova."
+  ],
+  "requisitos": [
+    "Conferir se as informações da avaliação e o período indicado correspondem à prova para a qual a declaração será utilizada.",
+    "Solicitar assinatura do professor responsável pela prova, conforme orientação relatada."
+  ],
+  "observacoes": [
+    "A captura apresenta o botão 'Imprimir'; a opção de salvar em PDF pode ser oferecida pela janela de impressão do navegador.",
+    "O documento exibido contém dados acadêmicos do estudante e campos relacionados às disciplinas, datas de prova e professores responsáveis.",
+    "Na captura, os campos de data da prova estão vazios; não se deve presumir que as datas são preenchidas automaticamente.",
+    "A declaração pode apoiar a solicitação de saída antecipada do trabalho, mas não comprova automaticamente direito à dispensa remunerada ou liberação obrigatória.",
+    "Não incluir na base de conhecimento dados pessoais, matrícula, documentos de identificação ou horários individuais mostrados nas capturas."
+  ],
+  "regrasInformadas": [
+    "O estudante solicita ao professor que aplicará a prova a assinatura da declaração, conforme o procedimento descrito pela pessoa que forneceu as informações.",
+    "O documento é apresentado no trabalho quando o estudante tem uma avaliação e precisa solicitar saída antecipada."
+  ],
+  "informacoesPendentes": [
+    "Confirmar com a FEMA se a assinatura do professor é sempre exigida e se é necessária alguma validação adicional.",
+    "Confirmar como são preenchidas as datas de prova quando a coluna correspondente estiver vazia.",
+    "Confirmar o setor institucional responsável por prestar orientações sobre essa declaração."
+  ],
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    }
+  ],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Declaração Calendário de Provas",
+    "tipo": "Captura de tela de página institucional e orientação sobre o procedimento",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
