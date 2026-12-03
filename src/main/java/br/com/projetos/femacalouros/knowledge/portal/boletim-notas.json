@@ -1,0 +1,62 @@
+{
+  "id": "desempenho-aluno-notas",
+  "titulo": "Consulta do boletim de notas por disciplina",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "secao": "Desempenho do Aluno — Notas",
+  "perguntasFrequentes": [
+    "Como consultar minhas notas na FEMA?",
+    "Onde encontro o boletim de notas?",
+    "Como ver minhas notas por disciplina?",
+    "Como consultar as notas do primeiro e do segundo semestre?",
+    "Por que minha média final ainda não aparece?",
+    "Como ver as avaliações parciais?",
+    "Onde encontro a média de cada matéria?",
+    "Como saber se minha média foi lançada?",
+    "Como consultar o boletim de outro ano?",
+    "Por que o boletim mostra um traço no lugar da média?"
+  ],
+  "resposta": "No Portal Acadêmico da FEMA, acesse Desempenho do Aluno e selecione Notas (Boletim de Notas). O boletim organiza as informações por disciplina e pode mostrar notas do primeiro e do segundo semestre, médias finais, resumo de médias lançadas e informações de exames, conforme a disponibilidade do período. A página também apresenta a opção Ver as avaliações parciais. Quando a média final ainda não estiver disponível, ela poderá aparecer em branco ou representada por um traço; no caso documentado, o período de exames ainda não havia sido encerrado.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA com a conta institucional.",
+    "No menu lateral, expandir Desempenho do Aluno.",
+    "Selecionar Notas (Boletim de Notas).",
+    "Consultar os cartões das disciplinas e as notas apresentadas para os períodos disponíveis.",
+    "Utilizar o campo Pesquisar disciplina, se desejar localizar uma matéria.",
+    "Selecionar o ano, quando necessário e quando a opção estiver disponível.",
+    "Clicar em Ver as avaliações parciais para consultar essa outra visualização, quando disponível."
+  ],
+  "indicadoresExibidos": [
+    "Média das disciplinas",
+    "Quantidade de médias lançadas",
+    "Quantidade de disciplinas de exame apresentada no resumo",
+    "Maior média",
+    "Notas por disciplina e por período/semestre",
+    "Situação da disciplina, quando exibida"
+  ],
+  "observacoes": [
+    "O boletim da captura apresenta notas semestrais e um campo de média final ainda sem valor.",
+    "Segundo o relato da estudante que documentou a tela, a média final não havia sido lançada porque o período de exames ainda estava em andamento.",
+    "A ausência de média final não deve ser interpretada automaticamente como reprovação, exame obrigatório ou erro no lançamento.",
+    "As notas, a matrícula e os dados acadêmicos individuais mostrados nas capturas não foram copiados para esta base de orientação."
+  ],
+  "informacoesPendentes": [
+    "Critérios oficiais de cálculo e publicação da média final.",
+    "Datas oficiais de fechamento do boletim e conclusão do período de exames.",
+    "Regras formais de aprovação e exame por disciplina."
+  ],
+  "links": [
+    {
+      "titulo": "Boletim de Notas — Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/academico/desempenho-aluno/notas/boletim"
+    }
+  ],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Desempenho do Aluno / Notas",
+    "tipo": "Captura de tela de página institucional e esclarecimento da estudante sobre o período de exames",
+    "url": "https://portal.fema.edu.br/academico/desempenho-aluno/notas/boletim",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
