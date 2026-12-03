@@ -1,0 +1,63 @@
+{
+  "id": "certificados-participacao-eventos",
+  "titulo": "Consulta de certificados de participação em eventos realizados na FEMA",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Como consultar meus certificados da FEMA?",
+    "Onde encontro os certificados de eventos da FEMA?",
+    "Como ver meu certificado de participação em eventos?",
+    "Como visualizar o certificado de um evento no Portal Acadêmico?",
+    "Onde encontro o certificado do Fórum Científico da FEMA?",
+    "O que fazer quando não aparece nenhum certificado da FEMA?",
+    "Por que a lista de certificados está vazia?",
+    "Com quem falar sobre um certificado que não apareceu?",
+    "Quais informações aparecem no certificado de participação?",
+    "Onde encontro os certificados dos eventos que participei na FEMA?"
+  ],
+  "resposta": "Para consultar certificados de participação em eventos realizados na FEMA, acesse o Portal Acadêmico e selecione a opção 'Certificados' no menu lateral. Se houver certificados associados ao seu acesso, a página apresentará uma lista de eventos. Clique no nome do evento desejado para visualizar o certificado. Se a página informar que você não possui certificados pela FEMA, entre em contato com o Departamento de Eventos da FEMA para esclarecer a situação.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "No menu lateral, clicar em 'Certificados'.",
+    "Consultar a seção 'Lista de Certificados de Participação em Eventos Realizados na FEMA'.",
+    "Se houver registros, localizar o evento desejado na lista.",
+    "Clicar no nome do evento para abrir a visualização do certificado.",
+    "Conferir as informações apresentadas no certificado."
+  ],
+  "requisitos": [],
+  "situacoesPossiveis": [
+    {
+      "situacao": "Certificados disponíveis",
+      "orientacao": "A página apresenta eventos em forma de links; ao selecionar um evento, o certificado correspondente é exibido para consulta."
+    },
+    {
+      "situacao": "Nenhum certificado disponível",
+      "orientacao": "A página informa que não há certificados da FEMA associados ao acesso e orienta o estudante a entrar em contato com o Departamento de Eventos da FEMA em caso de dúvidas."
+    }
+  ],
+  "observacoes": [
+    "A seção demonstrada é destinada a certificados de participação em eventos realizados na FEMA; não foi verificado se ela reúne certificados de eventos externos.",
+    "O certificado exibido como exemplo contém informações como evento, período, carga horária e dados de verificação de autenticidade. Os dados específicos do participante e o identificador do certificado não foram registrados nesta base.",
+    "As capturas demonstram a visualização do certificado, mas não confirmam o procedimento específico para realizar seu download ou impressão.",
+    "Não foi identificado um prazo de disponibilização dos certificados após cada evento."
+  ],
+  "informacoesPendentes": [
+    "Confirmar se o portal oferece opção própria de download ou se a impressão deve ser feita pelo visualizador.",
+    "Confirmar o prazo de emissão ou disponibilização dos certificados após os eventos.",
+    "Confirmar o canal de atendimento do Departamento de Eventos da FEMA."
+  ],
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    }
+  ],
+  "setorResponsavel": "Departamento de Eventos da FEMA",
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Certificados",
+    "tipo": "Capturas de tela de páginas institucionais",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
