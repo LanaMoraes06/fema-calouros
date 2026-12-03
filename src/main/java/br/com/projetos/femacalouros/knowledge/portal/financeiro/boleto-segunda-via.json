@@ -1,0 +1,86 @@
+{
+  "id": "boleto-segunda-via",
+  "titulo": "Consulta e emissão de segunda via de boleto da FEMA",
+  "categoria": "Financeiro",
+  "sistema": "Portal Acadêmico da FEMA",
+  "perguntasFrequentes": [
+    "Como tirar a segunda via do boleto da FEMA?",
+    "Onde encontro o boleto da mensalidade?",
+    "Como baixar o boleto pelo Portal Acadêmico?",
+    "O que faço depois de entrar em Boleto 2ª via?",
+    "Por que não aparece nenhum boleto pendente?",
+    "Quando o boleto fica disponível?",
+    "Até que dia posso pagar com desconto?",
+    "O que significa Nosso Número no boleto?",
+    "Como imprimir meu boleto?",
+    "Como conferir se o boleto é verdadeiro?",
+    "Com quem falar se meu boleto não estiver disponível?"
+  ],
+  "resposta": "Para consultar ou emitir a segunda via, acesse o Portal Acadêmico da FEMA e selecione Financeiro → Boleto 2ª via. Leia o aviso de segurança e clique em Estou ciente e desejo continuar. Na lista de boletos disponíveis, localize o documento desejado e clique no número exibido na coluna Nosso Número para abrir a emissão ou impressão pelo site da Caixa Econômica Federal. Se não houver boletos pendentes, o portal pode informar que não há boletos disponíveis. Antes de pagar, confira os dados do boleto; se houver inconsistência, não realize o pagamento e procure a FEMA.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA com a própria conta.",
+    "Na seção Financeiro, selecionar Boleto 2ª via.",
+    "Ler o aviso de segurança e de prevenção a fraudes exibido pelo portal.",
+    "Clicar em Estou ciente e desejo continuar para consultar os boletos.",
+    "Se houver boleto disponível, verificar vencimento, período de disponibilidade para impressão, local de pagamento e valor.",
+    "Clicar no número correspondente na coluna Nosso Número para acessar o boleto no ambiente de emissão da Caixa Econômica Federal.",
+    "Antes do pagamento, conferir a consistência das informações do documento."
+  ],
+  "camposExibidos": [
+    "Nosso Número",
+    "Vencimento",
+    "Disponível para impressão até",
+    "Local de Pagamento",
+    "Valor"
+  ],
+  "situacoesPossiveis": [
+    {
+      "situacao": "Boleto disponível",
+      "orientacao": "O portal lista o boleto e permite acessar a emissão clicando em Nosso Número."
+    },
+    {
+      "situacao": "Sem boletos pendentes",
+      "orientacao": "Segundo o relato fornecido, o portal apresenta uma mensagem informando que não existem boletos pendentes."
+    }
+  ],
+  "regrasConfirmadasNaCaptura": [
+    "A impressão dos boletos é encaminhada pelo Portal Acadêmico ao site da Caixa Econômica Federal.",
+    "A página instrui o estudante a clicar em Nosso Número para consultar ou imprimir o boleto.",
+    "O portal orienta verificar o local de pagamento e procurar a Tesouraria da FEMA caso o boleto não esteja disponível.",
+    "O aviso antifraude orienta não pagar o boleto se os dados estiverem inconsistentes e entrar em contato com a FEMA."
+  ],
+  "regrasInformadas": [
+    {
+      "texto": "Segundo relato do estudante, o boleto aparece após o dia 1 de cada mês.",
+      "confirmacaoInstitucional": "pendente"
+    },
+    {
+      "texto": "Segundo relato do estudante, há desconto até o dia 10. A elegibilidade e as condições do desconto devem ser verificadas no boleto ou com a Tesouraria.",
+      "confirmacaoInstitucional": "pendente"
+    }
+  ],
+  "observacoes": [
+    "Datas, valores, identificadores e condições exibidos em um boleto individual não devem ser tratados como regras gerais.",
+    "O procedimento documentado é apenas de consulta e emissão; o assistente virtual não deve solicitar dados bancários, senhas, códigos de pagamento ou informações pessoais do estudante.",
+    "Os dígitos bancários mostrados no aviso da captura não foram copiados como validação permanente, pois podem mudar e precisam ser conferidos em canais oficiais atualizados."
+  ],
+  "informacoesPendentes": [
+    "Confirmar oficialmente a data de disponibilização mensal do boleto.",
+    "Confirmar as condições e a data-limite do eventual desconto.",
+    "Verificar o procedimento de pagamento em caso de indisponibilidade no portal."
+  ],
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    }
+  ],
+  "setorResponsavel": "Tesouraria da FEMA",
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Boleto 2ª via",
+    "tipo": "Capturas de tela de página institucional e relato do estudante",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
