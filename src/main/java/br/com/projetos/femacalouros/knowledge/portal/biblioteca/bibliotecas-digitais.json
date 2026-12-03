@@ -1,0 +1,82 @@
+{
+  "id": "bibliotecas-digitais",
+  "titulo": "Acesso às Bibliotecas Digitais da FEMA",
+  "categoria": "Biblioteca",
+  "sistema": "Portal Acadêmico da FEMA",
+  "perguntasFrequentes": [
+    "Como acessar a Minha Biblioteca pela FEMA?",
+    "Onde encontro as bibliotecas digitais da FEMA?",
+    "Como pesquisar um livro digital na Minha Biblioteca?",
+    "Como ler um livro na Minha Biblioteca?",
+    "Como encontrar um livro de algoritmos na biblioteca digital?",
+    "Como continuar a leitura de um e-book?",
+    "Como navegar pelo sumário de um livro digital?",
+    "Onde encontro os meus livros e favoritos?",
+    "Como acessar a biblioteca ProView RT?",
+    "Onde estão as instruções para acessar o GEDWeb?",
+    "Existem tutoriais de acesso às bibliotecas digitais da FEMA?"
+  ],
+  "resposta": "No Portal Acadêmico da FEMA, abra a seção Bibliotecas Digitais. Nessa página, há acesso à Minha Biblioteca e opções de bibliotecas digitais como a ProView RT e o GEDWeb. Ao abrir a Minha Biblioteca, o estudante pode usar Pesquisar para localizar livros por título ou assunto, selecionar um resultado e acessar o leitor digital. A plataforma também apresenta Catálogo, Meus Livros, Favoritos e a opção Continuar lendo para títulos recentes. Para a ProView RT e o GEDWeb, a página do Portal Acadêmico disponibiliza links com instruções de acesso; siga esses tutoriais específicos.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "No menu lateral, selecionar Bibliotecas Digitais.",
+    "Na página de Bibliotecas Digitais, selecionar Minha Biblioteca.",
+    "Na plataforma Minha Biblioteca, clicar em Pesquisar, no menu lateral.",
+    "Digitar o nome de um livro, autor ou assunto no campo de pesquisa; a captura demonstra uma pesquisa por assunto.",
+    "Examinar os resultados e selecionar o título desejado para abrir o leitor digital.",
+    "No leitor, utilizar o sumário lateral para localizar capítulos e seções e os controles de navegação para continuar a leitura."
+  ],
+  "funcionalidadesObservadasMinhaBiblioteca": [
+    "Pesquisar títulos e conteúdos por meio da busca da plataforma.",
+    "Consultar o Catálogo.",
+    "Acessar Meus Livros e Favoritos pelo menu lateral.",
+    "Usar Continuar lendo na página inicial para retomar títulos recentes.",
+    "Visualizar coleções disponíveis na página inicial.",
+    "Navegar pelo sumário, capítulos e páginas dentro do leitor de e-books."
+  ],
+  "outrasBibliotecas": [
+    {
+      "nome": "ProView RT",
+      "descricao": "Biblioteca digital identificada na página Bibliotecas Digitais do Portal Acadêmico.",
+      "orientacao": "Usar o link Instruções de acesso ProView RT disponível no Portal Acadêmico. Há também um link Perguntas mais frequentes.",
+      "passoAPassoExternoDetalhado": null
+    },
+    {
+      "nome": "GEDWeb",
+      "descricao": "Plataforma de normas técnicas identificada na página Bibliotecas Digitais do Portal Acadêmico.",
+      "orientacao": "Usar o link Instruções de acesso GEDWeb disponível no Portal Acadêmico.",
+      "passoAPassoExternoDetalhado": null
+    }
+  ],
+  "requisitos": [],
+  "observacoes": [
+    "As capturas mostram acesso à Minha Biblioteca a partir do Portal Acadêmico e navegação na plataforma digital.",
+    "Não foram verificadas nas capturas regras de autenticação, limites de acesso, disponibilidade de títulos ou permissão de download.",
+    "O acervo digital pesquisável não deve ser confundido com a consulta ao acervo físico da biblioteca do Portal Acadêmico.",
+    "O conteúdo dos e-books exibidos no leitor não integra este registro de conhecimento; o registro documenta apenas os procedimentos de acesso e navegação."
+  ],
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    },
+    {
+      "titulo": "Minha Biblioteca (endereço exibido na captura)",
+      "url": "https://integrada.minhabiblioteca.com.br/home/dashboard"
+    }
+  ],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Bibliotecas Digitais e interface Minha Biblioteca",
+    "tipo": "Capturas de tela de páginas institucionais e plataforma de e-books",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "pendenciasVerificacao": [
+    "Confirmar se o acesso à Minha Biblioteca exige autenticação adicional ou possui restrições de uso.",
+    "Confirmar qual setor atende dúvidas de acesso às bibliotecas digitais.",
+    "Confirmar os endereços exatos dos tutoriais de acesso ProView RT e GEDWeb caso seja necessário disponibilizar links diretos.",
+    "Registrar data de verificação e validar a publicação institucional do conteúdo."
+  ],
+  "publicado": false
+}
