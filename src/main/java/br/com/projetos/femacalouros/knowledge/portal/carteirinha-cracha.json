@@ -1,0 +1,39 @@
+{
+  "id": "carteirinha-cracha",
+  "titulo": "Consulta, visualização e download da carteirinha estudantil",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Onde encontro minha carteirinha da FEMA?",
+    "Como visualizar a carteirinha estudantil?",
+    "Como baixar minha carteirinha da FEMA?",
+    "Como acessar a opção Carteirinha e Crachá?",
+    "Onde vejo a validade da minha carteirinha?",
+    "A carteirinha da FEMA tem QR Code?",
+    "Como consultar minha identificação estudantil no Portal Acadêmico?"
+  ],
+  "resposta": "No Portal Acadêmico da FEMA, acesse a opção \"Carteirinha e Crachá\" no menu lateral. Na página \"Carteiras de Identificação do Imesa\", localize sua identificação e expanda a área da carteira para exibir as opções. Selecione \"Visualizar\" para abrir a carteirinha digital ou \"Baixar\" para fazer o download, quando essas opções estiverem disponíveis.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "No menu lateral, selecionar \"Carteirinha e Crachá\".",
+    "Na página \"Carteiras de Identificação do Imesa\", localizar a identificação apresentada.",
+    "Clicar na identificação para expandir as opções disponíveis.",
+    "Clicar em \"Visualizar\" para consultar a carteirinha digital.",
+    "Ou clicar em \"Baixar\" para obter uma cópia da carteirinha."
+  ],
+  "requisitos": [],
+  "observacoes": [
+    "As capturas mostram uma identificação com curso e data de validade. A data exibida pertence à carteira da pessoa que acessou a página; não representa um prazo de validade geral para todos os estudantes.",
+    "A carteirinha visualizada pode exibir foto, nome, matrícula e QR Code. Não compartilhar esses dados ou imagens com o chatbot.",
+    "As capturas não informam como solicitar uma nova carteirinha, renovar sua validade ou corrigir dados cadastrais."
+  ],
+  "links": [],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Carteirinha e Crachá",
+    "tipo": "Capturas de tela de página institucional",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
