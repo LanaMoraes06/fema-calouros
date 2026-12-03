@@ -1,0 +1,52 @@
+{
+  "id": "disciplinas-do-aluno",
+  "titulo": "Consulta das disciplinas do aluno e acesso a notas e frequência",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Onde vejo minhas disciplinas na FEMA?",
+    "Como consultar as matérias que estou cursando?",
+    "Como pesquisar uma disciplina no Portal Acadêmico?",
+    "Como ver a frequência de uma matéria específica?",
+    "Como consultar as faltas de uma disciplina?",
+    "Onde encontro as notas de cada matéria?",
+    "Como acessar as notas pela lista de disciplinas?",
+    "O que significa Cursando na lista de disciplinas?",
+    "Como saber em qual série está uma disciplina?",
+    "Qual é a diferença entre Disciplinas do Aluno e Desempenho do Aluno?"
+  ],
+  "resposta": "No Portal Acadêmico da FEMA, acesse 'Disciplinas do Aluno' e depois 'Minhas'. Essa página apresenta as disciplinas do período atual, com o nome da matéria, a série e a situação exibida para cada uma. É possível pesquisar uma disciplina pelo nome. Em cada cartão, os botões 'Frequência' e 'Notas' redirecionam o estudante às respectivas consultas de desempenho acadêmico. Ao clicar em 'Frequência', abre-se o Dashboard de Frequência, que apresenta os indicadores das disciplinas; nas capturas, a disciplina escolhida aparece em destaque. O botão 'Notas' direciona à consulta de notas correspondente.",
+  "passos": [
+    "Acesse o Portal Acadêmico da FEMA.",
+    "No menu lateral, expanda a seção 'Disciplinas do Aluno'.",
+    "Selecione 'Minhas'.",
+    "Consulte os cartões das disciplinas do período atual ou utilize o campo 'Pesquisar disciplina'.",
+    "No cartão da disciplina desejada, clique em 'Frequência' para abrir o Dashboard de Frequência.",
+    "Se quiser consultar as notas, clique em 'Notas' no cartão correspondente."
+  ],
+  "requisitos": [
+    "Acessar a área acadêmica do Portal Acadêmico com uma sessão válida."
+  ],
+  "observacoes": [
+    "A página 'Minhas Disciplinas' exibe matérias do período atual, com série, situação e atalhos de frequência e notas quando disponíveis.",
+    "Nas capturas, o botão 'Frequência' abre um dashboard com informações de mais de uma disciplina, destacando aquela selecionada; portanto, não pressupor que a página mostra somente uma matéria.",
+    "A opção 'Notas' redireciona à consulta de notas, conforme o procedimento informado pela estudante.",
+    "A situação 'Cursando' indica o estado exibido naquele cartão, não uma regra fixa para todas as disciplinas.",
+    "Não usar dados pessoais, número de registro acadêmico, notas ou faltas individuais das capturas como conhecimento geral.",
+    "O conteúdo explica como navegar pelo portal; o assistente não acessa diretamente as notas ou a frequência particular do estudante."
+  ],
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA — Minhas Disciplinas",
+      "url": "https://portal.fema.edu.br/academico/disciplinas-aluno/minhas/consulta"
+    }
+  ],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Disciplinas do Aluno / Minhas",
+    "tipo": "Capturas de tela de página institucional e orientação de navegação",
+    "url": "https://portal.fema.edu.br/academico/disciplinas-aluno/minhas/consulta",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
