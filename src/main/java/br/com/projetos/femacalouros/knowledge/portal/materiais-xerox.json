@@ -1,0 +1,82 @@
+{
+  "id": "materiais-xerox",
+  "titulo": "Solicitação de impressão de materiais pelo Portal Acadêmico",
+  "categoria": "Serviços Acadêmicos",
+  "sistema": "Portal Acadêmico",
+  "funcionalidade": "Materiais Xerox",
+  "perguntasFrequentes": [
+    "Como imprimir um arquivo pela FEMA?",
+    "Onde solicito impressão de materiais no Portal Acadêmico?",
+    "Como enviar um PDF para impressão na FEMA?",
+    "Posso solicitar impressão de apenas algumas páginas?",
+    "Como escolher quantas cópias quero imprimir?",
+    "A FEMA oferece impressão colorida?",
+    "Onde é feita a impressão colorida?",
+    "Posso pedir folhas soltas, grampeadas ou encadernadas?",
+    "Como acompanho o status da impressão que solicitei?",
+    "Como sei se minha impressão está pronta para retirada?",
+    "Posso cancelar uma solicitação de impressão?",
+    "Outra pessoa pode retirar minha impressão?",
+    "Quais formatos de arquivo são aceitos para impressão?"
+  ],
+  "resposta": "No Portal Acadêmico da FEMA, acesse 'Materiais Xerox' e clique em 'Clique aqui para enviar arquivos para impressão'. Na página de solicitação, selecione um arquivo PDF, escolha o tipo de cópia (folhas soltas, folhas grampeadas ou cópia encadernada), o tipo de impressão (comum ou colorida), indique as páginas e o número de cópias desejado e clique uma única vez em 'Confirmar Solicitação'. O pedido poderá ser acompanhado na lista de arquivos solicitados, que apresenta sua situação. Quando aparecer 'Disponível para Retirada', o material estará indicado para retirada pelo próprio aluno solicitante.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "No menu lateral, selecionar 'Materiais Xerox'.",
+    "Na seção 'Solicitação de Impressão de Arquivo Enviado pelo Aluno (Upload)', clicar em 'Clique aqui para enviar arquivos para impressão'.",
+    "Selecionar o arquivo PDF que deseja imprimir.",
+    "Escolher o tipo de cópia: 'Folhas Soltas', 'Folhas Grampeadas' ou 'Cópia Encadernada'.",
+    "Selecionar o tipo de impressão: 'Impressão Comum' ou 'Impressão Colorida (Bloco 8)'.",
+    "No campo 'Páginas', informar todas as páginas ou especificar somente as páginas desejadas, conforme as orientações do formulário.",
+    "Informar o número de cópias desejado.",
+    "Clicar somente uma vez em 'Confirmar Solicitação' e aguardar o envio do arquivo.",
+    "Acompanhar o pedido na tabela 'Arquivos Solicitados', verificando a coluna 'Situação'.",
+    "Quando a situação indicar 'Disponível para Retirada', retirar o material pessoalmente, conforme as orientações do setor."
+  ],
+  "requisitos": [
+    "O arquivo enviado deve estar no formato PDF.",
+    "É necessário preencher as opções de impressão e confirmar a solicitação.",
+    "A retirada deve ser realizada exclusivamente pelo aluno solicitante, conforme a orientação exibida na página."
+  ],
+  "regrasInformadas": [
+    "Encadernações são cobradas à parte, conforme a quantidade de folhas.",
+    "Para imprimir apenas parte do arquivo, o estudante deve informar as páginas desejadas.",
+    "Arquivos que precisem de impressão colorida devem ser enviados em uma solicitação separada daqueles de impressão comum.",
+    "A impressão colorida possui preço diferenciado e é realizada apenas no Bloco 8, segundo a página consultada; o valor deve ser verificado no setor.",
+    "A solicitação pode ser excluída somente enquanto ainda não tiver sido impressa.",
+    "A impressão deve ser retirada exclusivamente pelo aluno que fez a solicitação.",
+    "O botão 'Confirmar Solicitação' deve ser acionado apenas uma vez, aguardando o envio do arquivo."
+  ],
+  "statusObservados": [
+    {
+      "status": "Disponível para Retirada",
+      "significado": "O pedido aparece na lista como disponível para retirada."
+    }
+  ],
+  "observacoes": [
+    "A página inicial mostra uma tabela de solicitações com data de envio, arquivo, páginas e situação.",
+    "A opção de cancelar solicitações ainda não impressas é representada por um ícone de X vermelho.",
+    "O print não apresenta preços, prazo de produção, horários de atendimento ou localização de retirada para impressões comuns.",
+    "Nomes de arquivos e informações pessoais dos exemplos da tela não foram copiados para esta base de conhecimento."
+  ],
+  "informacoesPendentes": [
+    "Confirmar o setor e o local para retirada das impressões comuns e coloridas.",
+    "Confirmar os preços de impressão, encadernação e formas de pagamento.",
+    "Confirmar o prazo médio de disponibilidade e o horário de atendimento.",
+    "Verificar se há restrições adicionais de tamanho ou quantidade de páginas por arquivo."
+  ],
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    }
+  ],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Materiais Xerox / Solicitação de Impressão de Arquivo",
+    "tipo": "Capturas de tela de página institucional",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
