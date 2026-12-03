@@ -1,0 +1,58 @@
+{
+  "id": "atualizacao-cadastro-aluno",
+  "titulo": "Atualização de Cadastro de Alunos no Portal Acadêmico",
+  "categoria": "Financeiro",
+  "sistema": "Portal Acadêmico da FEMA",
+  "perguntasFrequentes": [
+    "Como atualizar meu cadastro na FEMA?",
+    "Onde altero meu endereço no Portal Acadêmico?",
+    "Como atualizar meu telefone na FEMA?",
+    "Como mudar meu e-mail cadastrado?",
+    "Onde confirmo meus dados pessoais?",
+    "Como atualizar meu endereço de cobrança?",
+    "Preciso confirmar meus dados mesmo sem alterações?",
+    "Quais dados posso revisar na Atualização de Cadastro?"
+  ],
+  "resposta": "Para revisar ou atualizar seus dados, acesse o Portal Acadêmico da FEMA e escolha Financeiro → Atualização de Cadastro. Na página, confira as informações de endereço residencial, endereço de cobrança, telefones e e-mails. Corrija os campos necessários e clique em CONFIRMAR. A página também orienta o estudante a confirmar os dados caso estejam corretos.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA com a própria conta.",
+    "No menu lateral, localizar a seção Financeiro e clicar em Atualização de Cadastro.",
+    "Conferir os dados exibidos na página Atualização de Cadastro de Alunos.",
+    "Se necessário, atualizar endereço residencial e endereço de cobrança, incluindo número, CEP, cidade, UF e bairro.",
+    "Conferir ou atualizar os telefones e os e-mails nos campos disponíveis.",
+    "Depois de revisar os dados, clicar em CONFIRMAR."
+  ],
+  "camposExibidos": [
+    "Nome e registro acadêmico como identificação da conta",
+    "Endereço residencial: endereço, número, CEP, cidade, UF e bairro",
+    "Endereço de cobrança: endereço, número, CEP, cidade, UF e bairro",
+    "Telefones: residencial, comercial, celular e recado",
+    "E-mail principal e e-mail secundário"
+  ],
+  "requisitos": [
+    "Ter acesso à própria conta do Portal Acadêmico."
+  ],
+  "observacoes": [
+    "A interface solicita que o estudante confirme ou altere seus dados para melhorar o atendimento.",
+    "A captura não mostra uma mensagem posterior de sucesso nem informa prazo de atualização ou de propagação dos dados.",
+    "O assistente virtual deve apenas orientar o procedimento, sem pedir que o estudante envie endereço, telefone, e-mail, senha ou outros dados pessoais no chat."
+  ],
+  "informacoesPendentes": [
+    "Se algum campo exige confirmação adicional pela instituição.",
+    "Qual setor deve ser acionado caso um dado não possa ser alterado no portal."
+  ],
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    }
+  ],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Atualização de Cadastro de Alunos",
+    "tipo": "Captura de tela de página institucional",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
