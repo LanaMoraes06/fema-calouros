@@ -1,0 +1,65 @@
+{
+  "id": "troca-professores",
+  "titulo": "Consulta de faltas de professores e trocas de aulas",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Como saber se um professor faltou na FEMA?",
+    "Onde vejo as trocas de professores?",
+    "Como consultar alterações nas aulas de hoje?",
+    "Onde encontro a consulta de faltas e trocas de aulas?",
+    "Como saber se haverá outro professor na minha aula?",
+    "Como consultar as trocas de aula da minha turma?",
+    "Onde vejo a sala e a turma de uma troca de aulas?",
+    "O que significam primeiras aulas e últimas aulas na consulta de trocas?",
+    "Como verificar quando a lista de faltas e trocas foi atualizada?",
+    "A aba Troca de Professores serve para solicitar a troca de um docente?"
+  ],
+  "resposta": "Para consultar as informações disponibilizadas sobre faltas de professores e trocas de aulas na FEMA, acesse o Portal Acadêmico e selecione 'Troca de Professores' no menu lateral. A página apresenta a 'Consulta de Faltas e Trocas de Aulas', organizada por curso e período, com informações como data, sala, turma e registros nas colunas 'Primeiras Aulas' e 'Últimas Aulas'. Confira a data da última atualização indicada na página e identifique a linha correspondente à sua turma. A tela é de consulta; não apresenta uma função para solicitar a substituição de professores.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "No menu lateral, selecionar 'Troca de Professores'.",
+    "Localizar o título 'Consulta de Faltas e Trocas de Aulas'.",
+    "Verificar a data da última atualização exibida na página.",
+    "Identificar seu curso e período na listagem, quando houver registros disponíveis.",
+    "Conferir a data, a sala, a turma e as informações nas colunas 'Primeiras Aulas' e 'Últimas Aulas'."
+  ],
+  "camposExibidos": [
+    "Última atualização",
+    "Curso",
+    "Período",
+    "Data",
+    "Sala",
+    "Turma",
+    "Primeiras Aulas",
+    "Últimas Aulas"
+  ],
+  "requisitos": [],
+  "observacoes": [
+    "O nome da opção no menu lateral é 'Troca de Professores', mas o título da consulta é 'Consulta de Faltas e Trocas de Aulas'.",
+    "Na captura, os registros estão agrupados por cursos e há indicação do período 'Noite'.",
+    "A captura mostra a informação 'Última Atualização: 24/11/2026 12:08:24'. Esse é um dado da tela fotografada, não uma indicação de que o painel esteja atualmente atualizado.",
+    "O conteúdo da tabela pode mudar conforme novas informações sejam inseridas pela instituição.",
+    "A ausência de determinada turma na captura não comprova que não houve alteração nas aulas.",
+    "A página apresentada permite consultar registros, não solicitar uma troca de professor."
+  ],
+  "informacoesPendentes": [
+    "Como são definidos e atualizados os registros de faltas e substituições.",
+    "Qual setor institucional deve ser procurado se houver divergência nas informações.",
+    "Se há outro canal oficial de aviso de alterações de aula."
+  ],
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    }
+  ],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Troca de Professores / Consulta de Faltas e Trocas de Aulas",
+    "tipo": "Captura de tela de página institucional",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
