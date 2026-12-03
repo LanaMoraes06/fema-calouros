@@ -1,0 +1,54 @@
+{
+  "id": "emprestimos-renovacao-biblioteca",
+  "titulo": "Consulta de empréstimos e renovação de livros da Biblioteca",
+  "categoria": "Biblioteca",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Onde vejo meus empréstimos da biblioteca da FEMA?",
+    "Como consultar os livros que retirei da biblioteca?",
+    "Como saber a data de devolução de um livro?",
+    "Como renovar um empréstimo de livro na FEMA?",
+    "A renovação de livro é automática?",
+    "Quando sei se meu pedido de renovação foi aprovado?",
+    "Posso renovar um livro que está reservado?",
+    "O que significa DEVOLVIDO na lista de empréstimos?",
+    "Onde encontro o histórico de livros retirados?"
+  ],
+  "resposta": "No Portal Acadêmico da FEMA, acesse a opção Biblioteca – Empréstimos no menu lateral para consultar os livros retirados e as informações de cada empréstimo, incluindo as datas de retirada, de devolução prevista e de devolução realizada, quando disponíveis. A página informa que as solicitações de renovação são analisadas pela Biblioteca da FEMA, que livros reservados podem não ser renovados e que o estudante deve consultar novamente no próximo dia útil para verificar se a renovação foi efetuada.",
+  "passos": [
+    "Acesse o Portal Acadêmico da FEMA.",
+    "No menu lateral, selecione Biblioteca – Empréstimos.",
+    "Consulte a lista de livros retirados e suas informações, como título, autor, data de retirada, data prevista de devolução e data de devolução realizada, quando exibidas.",
+    "Caso tenha solicitado a renovação de um empréstimo, consulte novamente a página no próximo dia útil para verificar o resultado da análise da Biblioteca."
+  ],
+  "requisitos": [],
+  "regrasInformadas": [
+    "A solicitação de renovação do empréstimo será analisada pela Biblioteca da FEMA.",
+    "Livros que estiverem reservados podem não ser renovados.",
+    "A orientação exibida na página é consultar novamente no próximo dia útil para verificar se a renovação foi realizada."
+  ],
+  "observacoes": [
+    "Na captura fornecida, os empréstimos listados aparecem com a situação DEVOLVIDO, indicando devolução registrada para esses exemplares.",
+    "A captura não demonstra o botão ou o fluxo para efetuar uma nova solicitação de renovação.",
+    "Aprovação de renovação, limite de renovações, multas e condições de elegibilidade não foram confirmados pela captura."
+  ],
+  "informacoesPendentes": [
+    "Como solicitar efetivamente a renovação de um empréstimo ativo dentro do portal.",
+    "Se há limite de renovações, prazo máximo ou exigência de inexistência de atrasos.",
+    "Qual canal de contato oficial da Biblioteca para dúvidas sobre empréstimos."
+  ],
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    }
+  ],
+  "setorResponsavel": "Biblioteca da FEMA",
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Biblioteca – Empréstimos",
+    "tipo": "Captura de tela de página institucional",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
