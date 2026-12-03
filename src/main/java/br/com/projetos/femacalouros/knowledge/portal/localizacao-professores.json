@@ -1,0 +1,69 @@
+{
+  "id": "localizacao-professores",
+  "titulo": "Localização de professores e consulta de horários",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Como localizar um professor na FEMA?",
+    "Onde encontro os horários de um professor?",
+    "Como consultar a grade de horários de um docente?",
+    "Como pesquisar um professor pelo nome?",
+    "Como filtrar os professores pelo curso?",
+    "Como entrar em contato por e-mail com um professor?",
+    "Onde fica a opção Localização de Professor no Portal Acadêmico?",
+    "O que significa o botão azul com relógio na lista de professores?",
+    "Para que serve o botão verde com envelope?",
+    "Como encontrar um professor do meu curso?"
+  ],
+  "resposta": "No Portal Acadêmico da FEMA, abra a opção Localização de Professor no menu lateral. A página Localização de Professores apresenta uma lista de docentes, um campo de pesquisa e um filtro por curso. Localize o professor desejado pelo nome ou selecione um curso para refinar a lista. Na coluna Ações, o botão azul com ícone de relógio permite acessar a grade de horários do(a) professor(a), e o botão verde com ícone de envelope é destinado ao envio de e-mail para o(a) professor(a).",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "No menu lateral, selecionar Localização de Professor.",
+    "Na página Localização de Professores, procurar o docente no campo Pesquisar ou utilizar o filtro Filtrar por Curso.",
+    "Localizar o nome do professor na lista.",
+    "Clicar no botão azul com ícone de relógio para consultar a grade de horários do(a) professor(a).",
+    "Ou clicar no botão verde com ícone de envelope para acessar a ação de envio de e-mail ao(à) professor(a)."
+  ],
+  "requisitos": [],
+  "funcionalidades": [
+    {
+      "nome": "Pesquisa de professores",
+      "descricao": "Campo de pesquisa para localizar docentes na listagem."
+    },
+    {
+      "nome": "Filtro por curso",
+      "descricao": "Permite restringir a lista de docentes a um curso selecionado."
+    },
+    {
+      "nome": "Grade de horários",
+      "descricao": "Botão azul com relógio, identificado na interface como Ver grade de horários do(a) professor(a)."
+    },
+    {
+      "nome": "Envio de e-mail",
+      "descricao": "Botão verde com envelope, identificado na interface como Enviar e-mail para o(a) professor(a)."
+    }
+  ],
+  "observacoes": [
+    "A captura mostra as opções para consultar a grade de horários e enviar e-mail, mas não apresenta as telas abertas por esses botões.",
+    "Não há confirmação de consulta à localização física em tempo real, sala ou bloco do professor; a funcionalidade observada oferece acesso à grade de horários.",
+    "Não foram incluídos nomes ou contatos individuais de docentes na base de conhecimento."
+  ],
+  "informacoesPendentes": [
+    "Verificar quais dados aparecem após clicar em Ver grade de horários do(a) professor(a), especialmente se são exibidos sala e bloco.",
+    "Confirmar se o botão Enviar e-mail abre um formulário interno ou o aplicativo de e-mail do estudante."
+  ],
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    }
+  ],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Localização de Professores",
+    "tipo": "Capturas de tela de página institucional",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
