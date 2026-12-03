@@ -1,0 +1,65 @@
+{
+  "id": "desempenho-aluno-frequencia",
+  "titulo": "Consulta de frequência e faltas por disciplina",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "secao": "Desempenho do Aluno — Frequência",
+  "perguntasFrequentes": [
+    "Como consultar minhas faltas na FEMA?",
+    "Onde vejo minha frequência nas disciplinas?",
+    "Quantas faltas posso ter em uma matéria?",
+    "Qual é o limite de faltas na FEMA?",
+    "Como saber quantas faltas ainda tenho disponíveis?",
+    "Como consultar minhas presenças e ausências por mês?",
+    "Onde vejo faltas abonadas?",
+    "O que significa projeção até o fim no dashboard de frequência?",
+    "Como pesquisar uma disciplina no painel de frequência?",
+    "Como consultar as faltas de cada matéria no Portal Acadêmico?"
+  ],
+  "resposta": "No Portal Acadêmico da FEMA, abra Desempenho do Aluno e selecione Frequência. O Dashboard de Frequência apresenta as informações separadas por disciplina, incluindo percentual de frequência no período, presenças, faltas, limite de faltas, quantidade de aulas dadas e projeção de faltas até o fim do período. A página também apresenta um detalhamento mês a mês e, quando disponível, a opção Ver faltas. A própria página informa que o limite de faltas é de 25% da carga horária de cada disciplina.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA com a conta institucional.",
+    "No menu lateral, expandir Desempenho do Aluno.",
+    "Selecionar Frequência (Dashboard de Frequência).",
+    "Consultar os cartões de cada disciplina e os indicadores de presença e faltas.",
+    "Utilizar o campo Pesquisar disciplina, se necessário, para localizar uma matéria.",
+    "Consultar a seção Mês a mês e, quando disponível, clicar em Ver faltas para conferir o detalhamento."
+  ],
+  "regrasInformadas": [
+    "O texto exibido no Dashboard de Frequência informa que o limite de faltas é de 25% da carga horária de cada disciplina."
+  ],
+  "indicadoresExibidos": [
+    "Frequência no período (percentual)",
+    "Presenças",
+    "Faltas",
+    "Limite de faltas e faltas restantes",
+    "Aulas dadas e percentual da carga horária",
+    "Projeção até o fim do período",
+    "Frequência mês a mês",
+    "Faltas abonadas, quando registradas"
+  ],
+  "observacoes": [
+    "O dashboard apresenta um cartão separado para cada disciplina.",
+    "A projeção até o fim é uma estimativa apresentada pelo portal, não um número definitivo de faltas futuras.",
+    "O print mostra exemplos de faltas abonadas, mas não informa as regras ou o procedimento para solicitar abono.",
+    "Os números e percentuais mostrados nas capturas são dados individuais de uma conta e não devem ser reutilizados como informação geral para outros estudantes."
+  ],
+  "informacoesPendentes": [
+    "Condições e procedimento oficiais para solicitar ou registrar abono de faltas.",
+    "Se existem exceções ao limite geral de faltas conforme disciplina, modalidade ou norma institucional."
+  ],
+  "links": [
+    {
+      "titulo": "Dashboard de Frequência — Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/academico/desempenho-aluno/frequencia/dashboard"
+    }
+  ],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Desempenho do Aluno / Frequência",
+    "tipo": "Capturas de tela de página institucional",
+    "url": "https://portal.fema.edu.br/academico/desempenho-aluno/frequencia/dashboard",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
