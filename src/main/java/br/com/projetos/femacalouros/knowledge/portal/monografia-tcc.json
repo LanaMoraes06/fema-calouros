@@ -1,0 +1,95 @@
+{
+  "id": "monografia-tcc",
+  "titulo": "Monografia e acompanhamento do Trabalho de Conclusão de Curso (TCC)",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Onde encontro a aba Monografia no Portal Acadêmico da FEMA?",
+    "Por que a opção Monografia ainda não está disponível para mim?",
+    "Como escolher um orientador para o TCC?",
+    "Preciso conversar com o professor antes de escolhê-lo como orientador?",
+    "O professor pode recusar minha solicitação de orientação?",
+    "O que acontece se o orientador não tiver mais vagas?",
+    "Como saber se minha escolha de orientador foi aceita?",
+    "Onde consulto o prazo de entrega do pré-projeto de TCC?",
+    "Onde vejo as informações da qualificação e da banca final?",
+    "Como consultar a situação do meu TCC?",
+    "Onde encontro os registros de avaliação e acompanhamento da monografia?",
+    "Como solicitar alteração do título do TCC?"
+  ],
+  "resposta": "No Portal Acadêmico da FEMA, a seção Monografia permite acompanhar informações relacionadas ao Trabalho de Conclusão de Curso (TCC). Segundo o procedimento relatado, a funcionalidade passa a ficar disponível quando a etapa acadêmica de TCC é habilitada e os estudantes são informados sobre a escolha do orientador. Inicialmente, o estudante seleciona um professor e confirma sua solicitação de orientação. É recomendável conversar com o docente pretendido antes de solicitá-lo, pois há limite anual de orientandos e o professor pode aceitar ou recusar o pedido. Após a definição da orientação, a página pode apresentar dados gerais do TCC, prazo e arquivo do pré-projeto, informações de qualificação e banca final, situação do trabalho, avaliações e registros de acompanhamento. Os procedimentos e prazos específicos devem ser confirmados com o orientador e a coordenação do curso.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "Quando a funcionalidade estiver habilitada para a etapa de TCC, localizar e abrir a opção Monografia no menu lateral.",
+    "Na etapa de escolha de orientação, consultar os professores disponíveis e, preferencialmente, conversar antes com o professor desejado.",
+    "Selecionar o orientador pretendido e confirmar a solicitação no sistema, conforme as opções disponibilizadas para o estudante.",
+    "Acompanhar a situação da solicitação, pois o professor pode aceitá-la ou recusá-la.",
+    "Após a definição do orientador, consultar periodicamente a seção Monografia para acompanhar a situação do TCC, os prazos e os documentos disponibilizados.",
+    "Seguir as orientações do professor orientador e da coordenação sobre as entregas, a qualificação e a banca final."
+  ],
+  "etapasAcompanhamento": [
+    {
+      "nome": "Escolha de orientador",
+      "descricao": "Seleção e confirmação da solicitação de orientação; a aceitação depende do professor e das vagas disponíveis.",
+      "origem": "Relato de navegação fornecido pela estudante; tela de escolha não incluída nas capturas atuais."
+    },
+    {
+      "nome": "Pré-projeto",
+      "descricao": "A página pode apresentar o prazo de entrega e um link para consultar o arquivo associado ao pré-projeto.",
+      "origem": "Capturas do Portal Acadêmico."
+    },
+    {
+      "nome": "Qualificação",
+      "descricao": "A página possui campos para data, horário, local e prazo de entrega da qualificação; os campos podem ainda não estar preenchidos.",
+      "origem": "Capturas do Portal Acadêmico."
+    },
+    {
+      "nome": "Banca final",
+      "descricao": "A página possui campos para data, horário, localização, prazo de entrega e situação da banca final.",
+      "origem": "Capturas do Portal Acadêmico."
+    },
+    {
+      "nome": "Avaliações e acompanhamento",
+      "descricao": "A seção apresenta áreas para fichas de avaliação e relatórios de acompanhamento entre estudante e orientador, quando houver registros.",
+      "origem": "Capturas do Portal Acadêmico."
+    }
+  ],
+  "requisitos": [
+    "Estar na etapa do curso em que a funcionalidade Monografia e a escolha de orientador tenham sido habilitadas, conforme comunicado institucional."
+  ],
+  "regrasInformadas": [
+    "O estudante seleciona e confirma um pedido de orientação, que pode ser aceito ou recusado pelo professor.",
+    "Os professores possuem limite de orientandos por ano, e as vagas podem se esgotar.",
+    "É recomendado conversar previamente com o professor desejado, antes de solicitar a orientação no portal.",
+    "O orientador deve orientar o estudante durante as etapas do TCC."
+  ],
+  "observacoes": [
+    "As regras sobre abertura da aba, escolha, aceite e limite anual de orientandos foram relatadas pela estudante, mas não estão demonstradas nas capturas enviadas. Devem ser verificadas junto à coordenação ou em regulamento institucional.",
+    "Os prazos apresentados no Portal Acadêmico são associados ao trabalho e período consultados; não devem ser usados como datas gerais para todos os cursos ou estudantes.",
+    "A página informa que uma eventual alteração do título deve ser solicitada por protocolo, caso seja necessária.",
+    "As capturas mostram dados pessoais, identificação acadêmica e documentos particulares; esses dados não foram incluídos na base de conhecimento.",
+    "As imagens não demonstram o procedimento de envio ou substituição de arquivos do TCC, portanto esse fluxo não foi descrito como confirmado.",
+    "O assistente virtual deve explicar como acompanhar o procedimento, mas não pode selecionar orientadores, enviar trabalhos ou consultar a situação individual do aluno em sua conta."
+  ],
+  "informacoesPendentes": [
+    "Confirmar o momento e os critérios de disponibilização da seção Monografia para cada curso.",
+    "Confirmar as telas e ações exatas de seleção, confirmação, aceite ou recusa de orientador.",
+    "Confirmar os critérios de distribuição de vagas e os procedimentos quando o orientador não aceita o pedido.",
+    "Confirmar os procedimentos de submissão de pré-projeto, qualificação e trabalho final.",
+    "Confirmar o canal de suporte específico para dúvidas sobre a seção Monografia."
+  ],
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    }
+  ],
+  "setorResponsavel": "Coordenação do curso e professor orientador (referência para dúvidas sobre o TCC; canal específico de suporte da página a confirmar)",
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Monografia",
+    "tipo": "Capturas de tela de página institucional e relato de navegação da estudante",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
