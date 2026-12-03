@@ -1,0 +1,204 @@
+{
+  "id": "requisicoes-servicos-academicos",
+  "titulo": "Requisições de documentos e serviços acadêmicos no Portal Acadêmico",
+  "categoria": "Serviços Acadêmicos",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Como solicitar uma declaração na FEMA?",
+    "Onde fica a aba Requisições no Portal Acadêmico?",
+    "Como pedir declaração de matrícula?",
+    "Como solicitar meu histórico escolar?",
+    "Como pedir a ementa ou conteúdo programático das disciplinas?",
+    "Como solicitar declaração de atividades complementares?",
+    "Posso solicitar uma declaração de PIC ou PIBIC?",
+    "Quanto tempo demora para receber um documento solicitado?",
+    "Como recebo a declaração que solicitei?",
+    "As declarações da FEMA são gratuitas?",
+    "Onde consulto o valor de uma requisição?",
+    "Como é cobrado um documento solicitado pela FEMA?",
+    "Como pedir uma transferência de período?",
+    "Posso pedir uma declaração de matrícula e frequência mensal?",
+    "Como pedir segunda via de crachá na FEMA?"
+  ],
+  "resposta": "Para solicitar documentos acadêmicos, acesse o Portal Acadêmico da FEMA e selecione Requisições. A página lista os serviços disponíveis, seus valores e um campo de quantidade. Informe a quantidade desejada na linha do serviço e clique em Enviar. Segundo a orientação exibida, os documentos solicitados são disponibilizados eletronicamente em até cinco dias úteis a partir da solicitação, e eventuais valores são cobrados no boleto do mês seguinte. A estudante relatou recebimento por e-mail; esse canal de entrega ainda deve ser confirmado para todos os serviços.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA com as próprias credenciais.",
+    "No menu lateral, selecionar Requisições.",
+    "Localizar o documento ou serviço desejado na tabela Serviços Acadêmicos.",
+    "Ler a descrição do serviço e conferir o valor exibido.",
+    "Informar a quantidade solicitada no campo Qtde correspondente.",
+    "Conferir a seleção e clicar em Enviar.",
+    "Acompanhar o recebimento eletrônico do documento; segundo relato de uso, os documentos são enviados por e-mail."
+  ],
+  "requisitos": [
+    "Possuir acesso à área Requisições do Portal Acadêmico.",
+    "Selecionar o serviço correto e informar a quantidade desejada.",
+    "Observar condições específicas descritas para alguns serviços."
+  ],
+  "regrasInformadas": [
+    "O portal informa prazo de até 5 dias úteis, contado da data da solicitação, para disponibilização eletrônica dos documentos solicitados.",
+    "O portal informa que o valor da requisição será cobrado no boleto do mês seguinte.",
+    "Há serviços sem cobrança e serviços com valores distintos, conforme a tabela exibida.",
+    "Para declaração de matrícula com frequência mensal, o estudante precisa especificar o mês, e a descrição indica emissão apenas depois do dia 10 do mês seguinte ao solicitado.",
+    "As condições de cada serviço devem ser verificadas na própria descrição da tabela antes do envio."
+  ],
+  "observacoes": [
+    "A informação de que os documentos chegam por e-mail foi fornecida pela estudante; o print confirma apenas a disponibilização eletrônica em até 5 dias úteis, sem explicitar o canal para todos os serviços.",
+    "Os preços exibidos foram transcritos das capturas do Portal Acadêmico e podem mudar; não devem ser tratados como tabela de valores permanentemente vigente.",
+    "A listagem transcrita corresponde aos serviços visíveis nas capturas, não necessariamente a todo o catálogo da FEMA.",
+    "A página mostra campos de quantidade e o botão Enviar, mas não mostra uma tela posterior de confirmação da solicitação.",
+    "O chatbot orienta a usar a plataforma; não solicita documentos em nome do estudante e não deve coletar dados acadêmicos pessoais."
+  ],
+  "servicosObservados": [
+    {
+      "nome": "2ª via de cartão de acesso com chip — Internato Medicina",
+      "valorExibidoReais": 31.5,
+      "descricaoExibidaOuResumida": "2ª via do cartão de acesso para internato em Medicina."
+    },
+    {
+      "nome": "2ª via de crachá — estágio em Enfermagem ou prática supervisionada em Fisioterapia",
+      "valorExibidoReais": 15.75,
+      "descricaoExibidaOuResumida": "2ª via do crachá para atividades específicas de estágio/prática."
+    },
+    {
+      "nome": "Certificado de conclusão de curso",
+      "valorExibidoReais": 20.5,
+      "descricaoExibidaOuResumida": "Apresenta nome, RG e curso."
+    },
+    {
+      "nome": "Conteúdo programático (ementa) — série",
+      "valorExibidoReais": 28.4,
+      "descricaoExibidaOuResumida": "Abrange séries com disciplinas aprovadas no histórico; se precisar de apenas uma série, informar qual."
+    },
+    {
+      "nome": "Declaração de atividades complementares",
+      "valorExibidoReais": 0.0,
+      "descricaoExibidaOuResumida": "Informa eventos, cursos, palestras e respectivas cargas horárias registrados para o estudante."
+    },
+    {
+      "nome": "Declaração de banca de qualificação",
+      "valorExibidoReais": 20.5,
+      "descricaoExibidaOuResumida": "Apresenta nome, RA, série, curso, período e data da qualificação."
+    },
+    {
+      "nome": "Declaração de critério de avaliação",
+      "valorExibidoReais": 20.5,
+      "descricaoExibidaOuResumida": "Apresenta a forma de aprovação nas disciplinas cursadas."
+    },
+    {
+      "nome": "Declaração de defesa de monografia — via internet",
+      "valorExibidoReais": 20.5,
+      "descricaoExibidaOuResumida": "Apresenta nome, RA, série, período, curso e data de defesa."
+    },
+    {
+      "nome": "Declaração de matrícula",
+      "valorExibidoReais": 20.5,
+      "descricaoExibidaOuResumida": "Apresenta dados acadêmicos, duração e horários de início e término das aulas."
+    },
+    {
+      "nome": "Declaração de PIBIC",
+      "valorExibidoReais": 0.0,
+      "descricaoExibidaOuResumida": "Indica se o estudante desenvolve ou desenvolveu projeto de iniciação científica PIBIC."
+    },
+    {
+      "nome": "Declaração de PIC",
+      "valorExibidoReais": 0.0,
+      "descricaoExibidaOuResumida": "Indica se o estudante desenvolve ou desenvolveu projeto de iniciação científica PIC."
+    },
+    {
+      "nome": "Declaração de estágio supervisionado — Fisioterapia e Enfermagem",
+      "valorExibidoReais": 20.5,
+      "descricaoExibidaOuResumida": "Apresenta nome, RA, RG, série, período, curso e cronograma do estágio."
+    },
+    {
+      "nome": "Declaração de matrícula com previsão de término",
+      "valorExibidoReais": 20.5,
+      "descricaoExibidaOuResumida": "Apresenta dados acadêmicos e previsão de término do curso."
+    },
+    {
+      "nome": "Declaração de matrícula com frequência mensal",
+      "valorExibidoReais": 20.5,
+      "descricaoExibidaOuResumida": "Informa número de faltas e frequência de um mês especificado pelo aluno; observada condição de emissão a partir do dia 10 do mês seguinte."
+    },
+    {
+      "nome": "Declaração de matrícula com frequência anual",
+      "valorExibidoReais": 20.5,
+      "descricaoExibidaOuResumida": "Informa faltas e frequência anual; observada condição de emissão a partir do dia 10 do mês seguinte."
+    },
+    {
+      "nome": "Declaração de reconhecimento de instituição e curso",
+      "valorExibidoReais": 20.5,
+      "descricaoExibidaOuResumida": "Contém as portarias institucionais de reconhecimento/autorização mencionadas na página."
+    },
+    {
+      "nome": "Histórico escolar com disciplinas reprovadas",
+      "valorExibidoReais": 20.5,
+      "descricaoExibidaOuResumida": "Histórico dos períodos encerrados, incluindo disciplinas reprovadas."
+    },
+    {
+      "nome": "Histórico escolar sem disciplinas reprovadas",
+      "valorExibidoReais": 20.5,
+      "descricaoExibidaOuResumida": "Histórico dos períodos encerrados, sem exibir disciplinas reprovadas."
+    },
+    {
+      "nome": "Pedido de entrega fora do prazo — atividades complementares",
+      "valorExibidoReais": 402.0,
+      "descricaoExibidaOuResumida": "O estudante deve recolher a taxa e enviar a documentação correspondente."
+    },
+    {
+      "nome": "Pedido de entrega fora do prazo — atividades práticas de Direito",
+      "valorExibidoReais": 402.0,
+      "descricaoExibidaOuResumida": "Pedido relativo às atividades práticas do curso de Direito; exige taxa e documentação."
+    },
+    {
+      "nome": "Pedido de entrega fora do prazo — estágio supervisionado de Administração",
+      "valorExibidoReais": 402.0,
+      "descricaoExibidaOuResumida": "Pedido relativo ao estágio supervisionado de Administração; exige taxa e documentação."
+    },
+    {
+      "nome": "Pedido de entrega fora do prazo — estágio supervisionado de Ciências Contábeis",
+      "valorExibidoReais": 402.0,
+      "descricaoExibidaOuResumida": "Pedido relativo ao estágio supervisionado de Ciências Contábeis; exige taxa e documentação."
+    },
+    {
+      "nome": "Transferência de período",
+      "valorExibidoReais": 14.7,
+      "descricaoExibidaOuResumida": "Solicitação de mudança de período; a página menciona disponibilidade de vaga, parecer em até cinco dias úteis e justificativa na Seção de Alunos; convém consultar o procedimento vigente."
+    }
+  ],
+  "prazoDisponibilizacaoEletronica": {
+    "quantidade": 5,
+    "unidade": "dias úteis",
+    "contagem": "a partir da data da solicitação",
+    "origem": "texto visível no Portal Acadêmico"
+  },
+  "cobranca": {
+    "quando": "boleto do mês seguinte",
+    "origem": "observação visível no Portal Acadêmico"
+  },
+  "entrega": {
+    "formaConfirmadaNaTela": "disponibilização eletrônica",
+    "formaRelatadaPelaEstudante": "envio por e-mail",
+    "requerConfirmacao": true
+  },
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    }
+  ],
+  "setorResponsavel": "Seção de Alunos (contato de apoio a confirmar)",
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Requisições / Serviços Acadêmicos",
+    "tipo": "Capturas de tela de página institucional e relato de uso da estudante",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "informacoesPendentes": [
+    "Confirmar se todos os documentos requisitados são enviados por e-mail e qual endereço/canal é utilizado.",
+    "Conferir se o prazo informado de até cinco dias úteis se aplica a todas as requisições ou se há exceções.",
+    "Validar preços atuais antes de habilitar respostas com valores.",
+    "Confirmar o setor e canal oficial para dúvidas sobre requisições."
+  ],
+  "publicado": false
+}
