@@ -1,0 +1,52 @@
+{
+  "id": "horario-das-aulas",
+  "titulo": "Consulta e impressão do horário das aulas",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Onde vejo meu horário de aulas na FEMA?",
+    "Como consultar os dias e horários das minhas disciplinas?",
+    "Onde encontro a grade de horários do meu curso?",
+    "Como consultar meu horário semanal de aulas?",
+    "Como imprimir o horário das aulas?",
+    "Posso salvar meu horário de aulas em PDF?",
+    "Onde vejo em qual dia da semana tenho determinada disciplina?",
+    "Como consultar minha turma e o período no horário de aulas?",
+    "O que significa 'Sem Horário' na grade de aulas?"
+  ],
+  "resposta": "Para consultar seu horário de aulas, acesse o Portal Acadêmico da FEMA e selecione 'Horário das Aulas' no menu lateral. A página apresenta uma grade com os dias da semana, os horários e as disciplinas do estudante, além de informações como curso, série e período. Para imprimir, utilize o botão 'Imprimir' mostrado acima da grade. Dependendo das opções do navegador, também é possível salvar a página como PDF.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA com suas credenciais institucionais.",
+    "No menu lateral, clicar em 'Horário das Aulas'.",
+    "Conferir as informações de curso, série, período e ano exibidas no documento.",
+    "Consultar a tabela para identificar as disciplinas em cada dia da semana e horário.",
+    "Se desejar uma cópia, clicar em 'Imprimir' e escolher a impressora ou, se disponível no navegador, a opção de salvar em PDF."
+  ],
+  "requisitos": [
+    "Ter acesso autorizado ao Portal Acadêmico para consultar a própria grade de horários."
+  ],
+  "observacoes": [
+    "A grade exibida na captura é individual e corresponde a um ano e curso específicos; disciplinas e horários podem variar conforme a matrícula do estudante.",
+    "A tabela pode exibir atividades ou disciplinas identificadas como 'Sem Horário', sem um horário de aula definido na grade apresentada.",
+    "A captura não informa como solicitar correção ou atualização da grade de horários.",
+    "O chatbot deve orientar sobre como consultar os horários, sem afirmar qual é a grade pessoal de um estudante."
+  ],
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    }
+  ],
+  "setorResponsavel": null,
+  "informacoesPendentes": [
+    "Confirmar o setor responsável por correções ou dúvidas sobre horários e turmas.",
+    "Confirmar se existe um procedimento oficial para atualizar a grade quando houver divergências."
+  ],
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Horário das Aulas",
+    "tipo": "Captura de tela de página institucional",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
