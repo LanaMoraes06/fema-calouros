@@ -1,0 +1,119 @@
+{
+  "id": "pesquisas-pic-pibic-pibiti",
+  "titulo": "Iniciação Científica: PIC, PIBIC e PIBITI na FEMA",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Como participar de um projeto de iniciação científica na FEMA?",
+    "Onde encontro as inscrições de PIC, PIBIC ou PIBITI?",
+    "Como me inscrever no PIC pelo Portal Acadêmico?",
+    "Preciso conversar com um professor antes de me inscrever no PIC?",
+    "Como escolher um orientador de pesquisa?",
+    "O professor pode recusar orientar meu projeto?",
+    "Posso participar de uma pesquisa sem bolsa?",
+    "O PIC oferece bolsa de iniciação científica?",
+    "Qual é a diferença entre PIC e PIBIC na FEMA?",
+    "Como participar do PIBIC?",
+    "A inscrição no PIC 2027 ainda está aberta?",
+    "Onde vejo o edital e o cronograma de iniciação científica?",
+    "Que documentos preciso preparar para o PIC?",
+    "Como sei se minha inscrição de pesquisa está em andamento?",
+    "Onde acompanho o resultado da seleção para pesquisa?",
+    "Quando são divulgados os prazos de inscrição?"
+  ],
+  "resposta": "Para consultar os programas de iniciação científica da FEMA, acesse o Portal Acadêmico e escolha 'Pesquisas PIC/PIBIC/PIBITI' no menu lateral. A página reúne opções relacionadas a inscrições existentes e à realização de nova inscrição, conforme o período disponibilizado. Antes de se candidatar ao PIC, é recomendável apresentar a ideia de pesquisa ao professor que deseja ter como orientador e verificar sua disponibilidade. Leia sempre o edital e o cronograma da edição correspondente, pois requisitos, documentos, bolsas e prazos podem mudar. As regras e o fluxo de participação no PIBIC podem diferir do PIC: na seleção PIBIC 2026-2027 descrita pela FEMA, o docente apresenta o projeto e convida posteriormente um estudante para participar como bolsista ou voluntário.",
+  "passos": [
+    "Acessar a página oficial de Iniciação Científica da FEMA e consultar o programa e o edital da edição desejada.",
+    "Definir uma ideia de pesquisa e, no caso do PIC, conversar previamente com um professor que possa orientar o projeto.",
+    "Verificar com o professor sua disponibilidade e as condições para orientação; o contato prévio não garante a aceitação nem a inscrição.",
+    "Conferir no edital os requisitos, os anexos, o cronograma e a documentação exigida.",
+    "Quando as inscrições estiverem abertas, acessar o Portal Acadêmico da FEMA.",
+    "No menu lateral, selecionar 'Pesquisas PIC/PIBIC/PIBITI'.",
+    "Escolher a opção de nova inscrição, quando disponível, e seguir as instruções e exigências da edição correspondente.",
+    "Acompanhar a inscrição, as etapas de seleção e os resultados nos canais oficiais da FEMA e no Portal Acadêmico."
+  ],
+  "modalidades": [
+    {
+      "sigla": "PIC",
+      "nome": "Programa de Iniciação Científica",
+      "orientacao": "Na edição PIC 2027, o programa admite propostas individuais e em equipe, observadas as condições do edital. A modalidade individual envolve estudante e professor orientador. A inscrição é realizada pelo Portal Acadêmico, no ícone Pesquisas PIC/PIBIC/PIBITI.",
+      "bolsas": "Há possibilidade de bolsas mediante seleção e condições previstas em edital; a inscrição não garante concessão."
+    },
+    {
+      "sigla": "PIBIC",
+      "nome": "Programa Institucional de Bolsas de Iniciação Científica",
+      "orientacao": "De acordo com a notícia oficial sobre a seleção PIBIC 2026-2027, os projetos são propostos por docentes, que posteriormente convidam estudantes para atuar como bolsistas ou voluntários. Consultar o edital específico antes de iniciar qualquer processo.",
+      "bolsas": "Pode haver participação como bolsista conforme seleção e cotas do programa; consultar o edital vigente."
+    },
+    {
+      "sigla": "PIBITI",
+      "nome": "Programa Institucional de Bolsas de Iniciação em Desenvolvimento Tecnológico e Inovação",
+      "orientacao": "A FEMA disponibiliza uma seção institucional para PIBIC e PIBITI. Regras de inscrição e seleção devem ser consultadas no edital correspondente; as capturas não mostram o fluxo completo do PIBITI.",
+      "bolsas": "Verificar condições e disponibilidade no edital da modalidade."
+    }
+  ],
+  "requisitos": [
+    "Verificar matrícula, documentos e critérios de participação estabelecidos no edital da edição desejada.",
+    "Para o PIC 2027, a notícia institucional informa a necessidade de matrícula regular em curso de graduação, disponibilidade para pesquisa e Currículo Lattes atualizado.",
+    "Para o PIC 2027, consultar os modelos de projeto, o cronograma individual e as exigências de documentação e eventual submissão ao Comitê de Ética em Pesquisa, quando aplicável."
+  ],
+  "regrasInformadas": [
+    "A estudante relatou que costuma ser importante conversar diretamente com o orientador desejado antes da inscrição e explicar a ideia de pesquisa.",
+    "A estudante relatou que o professor pode aceitar ou não orientar e que a disponibilidade deve ser verificada diretamente com ele.",
+    "A estudante relatou que os avisos de abertura das inscrições e os prazos são enviados por e-mail. O e-mail não deve ser considerado o único canal oficial sem confirmação."
+  ],
+  "referenciaEdicao2027": {
+    "programa": "PIC",
+    "edicao": "2027",
+    "dataLimiteInscricao": "2026-11-30",
+    "situacaoEm2026-12-02": "O prazo informado na notícia oficial já passou; não afirmar que as inscrições continuam abertas sem nova publicação ou retificação.",
+    "quantidadeBolsasAnunciadas": 60,
+    "vigenciaAnunciada": "2027-03-01 a 2027-12-31",
+    "beneficioAnunciado": "Bolsa equivalente a 30% da mensalidade para os cursos em geral e 10% para Medicina, sujeita às regras da edição e ao resultado da seleção.",
+    "previsaoResultadoFinal": "2027-02-19",
+    "observacao": "Dados específicos do PIC 2027. Não reutilizar estes valores como regras permanentes de outras edições ou do PIBIC/PIBITI."
+  },
+  "observacoes": [
+    "Os prints mostram uma lista de opções, incluindo 'Inscrição em andamento - 2025' e 'Realizar nova inscrição'. O ano 2025 é o texto exibido no exemplo, não prova que haja inscrições abertas atualmente.",
+    "No PIC, contato prévio e disponibilidade do orientador devem ser tratados como recomendações e condições a confirmar no edital; não prometer aceite do professor.",
+    "A existência de bolsas não significa concessão automática para todos os participantes.",
+    "Os editais e cronogramas são específicos de cada programa e edição. Sempre consultar as versões mais recentes antes de informar prazos, benefícios ou documentação.",
+    "O chatbot apenas orienta a navegação e a consulta de informações; ele não envia inscrições nem acessa dados pessoais do aluno no Portal Acadêmico."
+  ],
+  "informacoesPendentes": [
+    "Conferir o fluxo detalhado do formulário após clicar em 'Realizar nova inscrição'.",
+    "Confirmar se há um procedimento de aceite ou recusa do orientador diretamente no Portal Acadêmico e como a situação é exibida.",
+    "Verificar quais notificações efetivamente são enviadas por e-mail e quais são publicadas em outros canais.",
+    "Conferir os editais específicos e atualizados do PIBIC e PIBITI antes de orientar sobre inscrições e bolsas dessas modalidades."
+  ],
+  "links": [
+    {
+      "titulo": "Iniciação Científica — FEMA",
+      "url": "https://www.fema.edu.br/iniciacao-cientifica/"
+    },
+    {
+      "titulo": "PIC — edital e informações",
+      "url": "https://www.fema.edu.br/iniciacao-cientifica/pic/"
+    },
+    {
+      "titulo": "PIBIC e PIBITI — informações e editais",
+      "url": "https://www.fema.edu.br/iniciacao-cientifica/pibic-pibiti/"
+    },
+    {
+      "titulo": "Notícia oficial — inscrições PIC 2027",
+      "url": "https://www.fema.edu.br/inscricoes-abertas-para-o-programa-de-iniciacao-cientifica-pic-da-fema/"
+    },
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    }
+  ],
+  "setorResponsavel": "Comissão Científica da FEMA (conforme o programa e o edital)",
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Pesquisas PIC/PIBIC/PIBITI e página institucional de Iniciação Científica",
+    "tipo": "Capturas de tela e páginas institucionais oficiais",
+    "url": "https://www.fema.edu.br/iniciacao-cientifica/",
+    "dataVerificacao": "2026-12-02"
+  },
+  "publicado": false
+}
