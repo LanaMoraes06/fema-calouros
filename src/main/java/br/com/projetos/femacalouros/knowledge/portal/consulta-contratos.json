@@ -1,0 +1,44 @@
+{
+  "id": "consulta-contratos",
+  "titulo": "Consulta e download de contratos acadêmicos",
+  "categoria": "Vida Acadêmica",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Onde encontro meu contrato da FEMA?",
+    "Como baixar meu contrato acadêmico?",
+    "Como consultar meus contratos no Portal Acadêmico?",
+    "Onde ficam os contratos de semestres anteriores?",
+    "Posso acessar os contratos de outros períodos?",
+    "O que acontece quando clico em um contrato?",
+    "Como obter uma cópia do meu contrato de matrícula?"
+  ],
+  "resposta": "Para consultar seus contratos acadêmicos, acesse o Portal Acadêmico da FEMA e selecione a opção 'Contratos' no menu lateral. A página 'Consulta de Contratos' apresenta os contratos disponíveis, identificados por ano e semestre. Clique no link correspondente ao período desejado para baixar o contrato.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "No menu lateral, selecionar a opção 'Contratos'.",
+    "Na página 'Consulta de Contratos', identificar o contrato pelo ano e semestre apresentados.",
+    "Clicar no link do contrato desejado.",
+    "Localizar o arquivo baixado pelo navegador para consultá-lo."
+  ],
+  "requisitos": [],
+  "observacoes": [
+    "A página mostra uma lista de contratos disponíveis para consulta, identificados pelo ano e semestre.",
+    "Os períodos exibidos na captura são exemplos associados à conta acessada e não representam os contratos disponíveis para todos os estudantes.",
+    "O clique no link realiza o download do contrato, conforme observado durante o uso da funcionalidade.",
+    "A captura não informa como assinar, alterar, cancelar ou solicitar a emissão de um contrato não listado."
+  ],
+  "links": [
+    {
+      "titulo": "Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/aplicacao"
+    }
+  ],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Contratos",
+    "tipo": "Captura de tela de página institucional e observação do fluxo de download informada pela usuária",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
