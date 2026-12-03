@@ -1,0 +1,49 @@
+{
+  "id": "declaracao-imposto-de-renda",
+  "titulo": "Consulta e impressão da declaração de pagamentos para Imposto de Renda",
+  "categoria": "Financeiro",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Onde encontro a declaração para o Imposto de Renda na FEMA?",
+    "Como imprimir minha declaração de pagamentos da faculdade?",
+    "Como consultar quanto paguei de mensalidade em determinado ano?",
+    "A declaração de Imposto de Renda mostra os valores que paguei?",
+    "O valor da declaração é igual para todos os alunos?",
+    "Minha bolsa altera o valor mostrado na declaração?",
+    "A declaração leva em consideração o meu curso?",
+    "Como obter um comprovante dos pagamentos à FEMA?",
+    "Posso imprimir a declaração pelo Portal Acadêmico?",
+    "A declaração mostra o total pago no ano?"
+  ],
+  "resposta": "No Portal Acadêmico da FEMA, acesse a opção Financeiro > Declaração Imposto de Renda. A página apresenta uma declaração emitida eletronicamente com o valor total de mensalidades pagas no ano informado no documento. Para obter uma via impressa, clique em Imprimir. O valor exibido é individual e pode variar conforme os pagamentos realizados, o curso e eventuais bolsas, conforme orientação fornecida sobre a funcionalidade.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "No menu lateral, localizar a seção Financeiro.",
+    "Selecionar Declaração Imposto de Renda.",
+    "Conferir o ano de referência e as informações da declaração gerada para o estudante.",
+    "Clicar em Imprimir para imprimir o documento."
+  ],
+  "regrasInformadas": [
+    "O valor apresentado na declaração corresponde aos pagamentos considerados para o estudante no ano de referência; não é um valor fixo para todos.",
+    "O montante pode variar conforme os pagamentos efetuados, o curso e eventuais bolsas, segundo a orientação fornecida."
+  ],
+  "observacoes": [
+    "A captura mostra uma declaração eletrônica com identificação institucional, ano de referência, valor total e botão Imprimir.",
+    "Esta funcionalidade foi documentada apenas como consulta e impressão da declaração; não há evidência, na imagem, de solicitação de alteração ou envio automático por e-mail.",
+    "O valor específico exibido na captura pertence ao estudante e não deve ser utilizado como valor geral, nem incluído na base de conhecimento.",
+    "A declaração apresentada não estabelece, por si só, regras de dedução fiscal ou o tratamento tributário dos valores; eventuais dúvidas tributárias devem ser verificadas com fonte competente."
+  ],
+  "informacoesPendentes": [
+    "Confirmar se o portal oferece seleção de diferentes anos de referência.",
+    "Confirmar institucionalmente a regra de cálculo do valor declarado, incluindo a consideração de bolsas e descontos."
+  ],
+  "links": [],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — Financeiro — Declaração Imposto de Renda",
+    "tipo": "Captura de tela da interface institucional e orientações complementares fornecidas",
+    "url": "https://portal.fema.edu.br/aplicacao",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
