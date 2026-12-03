@@ -1,0 +1,63 @@
+{
+  "id": "consulta-acervo-biblioteca",
+  "titulo": "Consulta ao Acervo da Biblioteca da FEMA",
+  "categoria": "Biblioteca",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Como consultar o acervo da biblioteca da FEMA?",
+    "Como pesquisar um livro na biblioteca da FEMA?",
+    "Onde encontro livros e normas técnicas no Portal Acadêmico?",
+    "Posso filtrar o acervo por curso?",
+    "Como pesquisar por autor ou palavra-chave?",
+    "Como encontrar um trabalho de PIBIC, PIBITI ou PIC no acervo?",
+    "Como encontrar PDFs disponíveis no acervo da biblioteca?",
+    "Por que alguns materiais aparecem como sem arquivo?"
+  ],
+  "resposta": "No Portal Acadêmico da FEMA, acesse Biblioteca > Acervo da Biblioteca. Na página Acervo da Biblioteca, é possível pesquisar materiais por título, autor, palavra-chave ou classificação e refinar os resultados por tipo de material, curso e ano. Os resultados mostram informações sobre as obras e indicam se há um arquivo digital disponível.",
+  "passos": [
+    "Acessar o Portal Acadêmico da FEMA.",
+    "No menu lateral, selecionar Biblioteca e acessar Acervo da Biblioteca.",
+    "Digitar o termo desejado no campo de pesquisa, por exemplo, título, autor, palavra-chave ou classificação.",
+    "Se necessário, utilizar o filtro Todos os tipos para escolher a categoria do material.",
+    "Se necessário, utilizar o filtro Todos os cursos para restringir os resultados a um curso.",
+    "Utilizar os controles Filtros e Ano, quando necessário, para refinar a pesquisa.",
+    "Consultar os resultados apresentados e verificar os dados bibliográficos e a coluna Arquivo.",
+    "Quando houver um link de arquivo digital, acessá-lo pela opção correspondente."
+  ],
+  "tiposDeMaterialVisiveis": [
+    "Livro",
+    "Manuais",
+    "Normas técnicas",
+    "PIBIC",
+    "PIBITI",
+    "PIC"
+  ],
+  "camposVisiveisNosResultados": [
+    "Informações do material",
+    "Participantes",
+    "Curso",
+    "Palavras-chave",
+    "Arquivo"
+  ],
+  "observacoes": [
+    "A lista de tipos de material apresentada corresponde às opções visíveis na captura de tela e pode conter outras opções.",
+    "Alguns registros indicam Sem arquivo; nem todo material listado possui PDF disponível para acesso.",
+    "A tela de consulta ao acervo é diferente da opção Biblioteca - Empréstimos; os procedimentos para empréstimo não estão descritos nesta orientação.",
+    "A disponibilidade física de exemplares e as condições de empréstimo não podem ser confirmadas apenas pelas capturas."
+  ],
+  "requisitos": [],
+  "links": [
+    {
+      "titulo": "Consulta ao Acervo da Biblioteca",
+      "url": "https://portal.fema.edu.br/academico/biblioteca/acervo/consulta"
+    }
+  ],
+  "setorResponsavel": "Biblioteca da FEMA (setor de apoio a confirmar)",
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA - Acervo da Biblioteca",
+    "tipo": "Capturas de tela de página institucional",
+    "url": "https://portal.fema.edu.br/academico/biblioteca/acervo/consulta",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
