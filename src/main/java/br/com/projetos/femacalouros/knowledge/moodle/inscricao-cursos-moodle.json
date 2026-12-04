@@ -1,0 +1,59 @@
+{
+  "id": "inscricao-cursos-moodle",
+  "titulo": "Consulta de cursos e inscrição em disciplinas no Moodle da FEMA",
+  "categoria": "Sistemas Acadêmicos",
+  "sistema": "Moodle da FEMA",
+  "perguntasFrequentes": [
+    "Como encontrar os cursos no Moodle da FEMA?",
+    "Onde vejo minhas disciplinas no Moodle?",
+    "Como me inscrever em uma disciplina do Moodle?",
+    "Onde fica a opção Cursos no Moodle?",
+    "Como usar a chave de inscrição no Moodle?",
+    "Quem fornece a chave de inscrição do Moodle?",
+    "Como pesquisar uma matéria no Moodle?",
+    "Como encontrar o curso de uma disciplina no Moodle?",
+    "O que fazer quando o Moodle pede uma chave de inscrição?",
+    "Qual é a diferença entre Cursos e Meus cursos no Moodle?",
+    "Como entrar em uma turma do Moodle?"
+  ],
+  "resposta": "No Moodle da FEMA, a opção 'Meus cursos' permite consultar os cursos já associados à conta do estudante. Para localizar outras disciplinas, acesse 'Cursos', pesquise pelo nome ou navegue pelas categorias e selecione a disciplina desejada. Quando a página mostrar 'Autoinscrição (Estudante)', informe a chave de inscrição fornecida pelo professor e clique em 'Inscreva-me'.",
+  "passos": [
+    "Acessar o ambiente Moodle da FEMA com sua conta institucional.",
+    "Para consultar disciplinas às quais já tem acesso, selecionar 'Meus cursos' na navegação superior.",
+    "Para localizar uma disciplina na lista de cursos, selecionar 'Cursos'.",
+    "Utilizar 'Buscar cursos' ou navegar pelas categorias e cursos exibidos na página.",
+    "Expandir a categoria desejada, quando necessário, e clicar no nome da disciplina correspondente.",
+    "Se a página apresentar a opção 'Autoinscrição (Estudante)', localizar o campo 'Chave de inscrição'.",
+    "Inserir a chave fornecida pelo professor responsável pela disciplina.",
+    "Clicar em 'Inscreva-me' para enviar a solicitação de autoinscrição."
+  ],
+  "requisitos": [
+    "Ter acesso à conta no ambiente Moodle da FEMA.",
+    "Para disciplinas que exigem autoinscrição com chave, obter a chave diretamente com o professor."
+  ],
+  "observacoes": [
+    "A opção 'Meus cursos' mostra cursos já vinculados à conta do estudante; a opção 'Cursos' permite procurar cursos no catálogo.",
+    "Nas capturas, a navegação por cursos oferece busca por nome e seleção de categorias, além de listas que podem ser expandidas.",
+    "A tela de inscrição mostrada apresenta a modalidade 'Autoinscrição (Estudante)', o campo 'Chave de inscrição' e o botão 'Inscreva-me'.",
+    "Nem todas as disciplinas necessariamente utilizam inscrição por chave; as capturas demonstram esse procedimento para um curso específico.",
+    "A chave de inscrição é fornecida pelo professor, conforme a orientação recebida. Não compartilhar chaves específicas na base de conhecimento do chatbot.",
+    "As imagens não demonstram o procedimento de recuperação de acesso ao Moodle nem confirmam um endereço eletrônico específico para a plataforma."
+  ],
+  "regrasInformadas": [
+    "Quando houver exigência de chave de inscrição, o estudante deverá obtê-la com o professor responsável."
+  ],
+  "informacoesPendentes": [
+    "Confirmar o endereço oficial de acesso ao Moodle da FEMA.",
+    "Confirmar quais credenciais são utilizadas para acessar o Moodle e como recuperar o acesso quando necessário.",
+    "Confirmar se existem outras modalidades de inscrição em disciplinas além da autoinscrição por chave."
+  ],
+  "links": [],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Moodle da FEMA — Cursos, Meus cursos e Autoinscrição (Estudante)",
+    "tipo": "Capturas de tela de ambiente institucional e orientação sobre a chave de inscrição",
+    "url": null,
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
