@@ -27,7 +27,12 @@
     "A carteirinha visualizada pode exibir foto, nome, matrícula e QR Code. Não compartilhar esses dados ou imagens com o chatbot.",
     "As capturas não informam como solicitar uma nova carteirinha, renovar sua validade ou corrigir dados cadastrais."
   ],
-  "links": [],
+  "links": [
+    {
+      "titulo": "Acessar o Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/"
+    }
+  ],
   "setorResponsavel": null,
   "fonte": {
     "titulo": "Portal Acadêmico da FEMA — Carteirinha e Crachá",

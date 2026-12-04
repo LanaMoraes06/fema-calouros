@@ -42,7 +42,12 @@
     "Não foram informadas exceções ao procedimento.",
     "As capturas não mostram procedimentos adicionais de verificação de identidade nem quais dados específicos podem ser consultados."
   ],
-  "links": [],
+  "links": [
+    {
+      "titulo": "Acessar o Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/"
+    }
+  ],
   "setorResponsavel": "Seção de Alunos",
   "fonte": {
     "titulo": "Portal Acadêmico da FEMA - Autorizar Pessoas",

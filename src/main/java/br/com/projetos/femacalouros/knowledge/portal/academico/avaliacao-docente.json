@@ -43,7 +43,12 @@
     "O período de abertura e o prazo final não foram informados com datas específicas.",
     "Não foram fornecidos detalhes sobre o botão de envio ou confirmação final da avaliação."
   ],
-  "links": [],
+  "links": [
+    {
+      "titulo": "Acessar o Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/"
+    }
+  ],
   "setorResponsavel": "Seção de Alunos",
   "fonte": {
     "titulo": "Portal Acadêmico da FEMA - Avaliação Docente",

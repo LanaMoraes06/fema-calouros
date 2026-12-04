@@ -52,6 +52,10 @@
     {
       "titulo": "Dashboard de Frequência — Portal Acadêmico da FEMA",
       "url": "https://portal.fema.edu.br/academico/desempenho-aluno/frequencia/dashboard"
+    },
+    {
+      "titulo": "Acessar o Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/"
     }
   ],
   "setorResponsavel": null,

@@ -63,6 +63,10 @@
     {
       "titulo": "Minha Biblioteca (endereço exibido na captura)",
       "url": "https://integrada.minhabiblioteca.com.br/home/dashboard"
+    },
+    {
+      "titulo": "Acessar o Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/"
     }
   ],
   "setorResponsavel": null,

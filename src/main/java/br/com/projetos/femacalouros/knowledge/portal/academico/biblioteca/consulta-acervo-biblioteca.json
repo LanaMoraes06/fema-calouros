@@ -50,6 +50,10 @@
     {
       "titulo": "Consulta ao Acervo da Biblioteca",
       "url": "https://portal.fema.edu.br/academico/biblioteca/acervo/consulta"
+    },
+    {
+      "titulo": "Acessar o Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/"
     }
   ],
   "setorResponsavel": "Biblioteca da FEMA (setor de apoio a confirmar)",

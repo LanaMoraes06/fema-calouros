@@ -55,7 +55,12 @@
     "A análise pode levar alguns dias ou semanas, conforme relato fornecido; nenhum prazo oficial foi identificado nas capturas.",
     "O cadastro da atividade e o envio do certificado são etapas distintas."
   ],
-  "links": [],
+  "links": [
+    {
+      "titulo": "Acessar o Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/"
+    }
+  ],
   "setorResponsavel": "Seção de Alunos",
   "fonte": {
     "titulo": "Portal Acadêmico da FEMA - Atividades Complementares / Envio de Atividades Complementares",

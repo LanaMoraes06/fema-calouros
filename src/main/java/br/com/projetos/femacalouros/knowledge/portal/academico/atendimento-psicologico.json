@@ -48,7 +48,12 @@
     }
   ],
 
-  "links": [],
+  "links": [
+    {
+      "titulo": "Acessar o Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/"
+    }
+  ],
   "setorResponsavel": "Atendimento Psicológico",
 
   "fonte": {

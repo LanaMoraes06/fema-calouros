@@ -37,7 +37,12 @@
     "Confirmar se o portal oferece seleção de diferentes anos de referência.",
     "Confirmar institucionalmente a regra de cálculo do valor declarado, incluindo a consideração de bolsas e descontos."
   ],
-  "links": [],
+  "links": [
+    {
+      "titulo": "Acessar o Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/"
+    }
+  ],
   "setorResponsavel": null,
   "fonte": {
     "titulo": "Portal Acadêmico da FEMA — Financeiro — Declaração Imposto de Renda",

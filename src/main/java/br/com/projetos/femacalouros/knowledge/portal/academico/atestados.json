@@ -34,7 +34,12 @@
     "A captura da página Atestados exibe um link intitulado 'TUTORIAL - Licenças Gestante / Saúde', mas o conteúdo desse tutorial não foi fornecido nem analisado.",
     "Os detalhes do procedimento no 1Doc, as condições de liberação da aba e os critérios de avaliação das atividades precisam de confirmação em orientação institucional oficial."
   ],
-  "links": [],
+  "links": [
+    {
+      "titulo": "Acessar o Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/"
+    }
+  ],
   "setorResponsavel": "Seção de Alunos",
   "fonte": {
     "titulo": "Portal Acadêmico da FEMA - Atestados",

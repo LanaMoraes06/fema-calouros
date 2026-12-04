@@ -39,6 +39,10 @@
     {
       "titulo": "Portal Acadêmico da FEMA — Minhas Disciplinas",
       "url": "https://portal.fema.edu.br/academico/disciplinas-aluno/minhas/consulta"
+    },
+    {
+      "titulo": "Acessar o Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/"
     }
   ],
   "setorResponsavel": null,
