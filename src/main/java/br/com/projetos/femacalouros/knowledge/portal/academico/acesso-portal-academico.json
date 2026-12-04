@@ -1,0 +1,46 @@
+{
+  "id": "acesso-portal-academico",
+  "titulo": "Como acessar o Portal Acadêmico da FEMA",
+  "categoria": "Sistemas Acadêmicos",
+  "sistema": "Portal Acadêmico",
+  "perguntasFrequentes": [
+    "Como acessar o Portal Acadêmico da FEMA?",
+    "Qual é o link do Portal Acadêmico?",
+    "Onde faço login no Portal Acadêmico?",
+    "O que preciso para entrar no Portal Acadêmico?",
+    "Qual documento uso para acessar o Portal Acadêmico?",
+    "Preciso do CPF para entrar no portal da FEMA?",
+    "Como entrar no portal do aluno da FEMA?",
+    "Onde encontro o Portal Acadêmico da FEMA?"
+  ],
+  "resposta": "Para acessar o Portal Acadêmico da FEMA, entre em https://portal.fema.edu.br/ e faça login informando seu CPF e sua senha de acesso. Não compartilhe sua senha com outras pessoas.",
+  "passos": [
+    "Acesse https://portal.fema.edu.br/.",
+    "Na área de acesso, informe seu CPF.",
+    "Informe sua senha de acesso ao Portal Acadêmico.",
+    "Conclua o login para acessar as funcionalidades disponíveis na sua conta."
+  ],
+  "requisitos": [
+    "CPF do estudante.",
+    "Senha de acesso ao Portal Acadêmico."
+  ],
+  "observacoes": [
+    "As credenciais são informadas diretamente na página oficial do Portal Acadêmico, nunca no chatbot FEMA Calouros.",
+    "O procedimento de recuperação de senha não foi documentado nesta orientação.",
+    "O chatbot apenas informa o endereço e explica o acesso; não realiza autenticação no Portal Acadêmico."
+  ],
+  "links": [
+    {
+      "titulo": "Acessar o Portal Acadêmico da FEMA",
+      "url": "https://portal.fema.edu.br/"
+    }
+  ],
+  "setorResponsavel": null,
+  "fonte": {
+    "titulo": "Portal Acadêmico da FEMA — acesso à plataforma",
+    "tipo": "Orientação de acesso fornecida pela responsável pela base de conhecimento",
+    "url": "https://portal.fema.edu.br/",
+    "dataVerificacao": null
+  },
+  "publicado": false
+}
