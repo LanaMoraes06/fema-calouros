@@ -14,6 +14,7 @@ import org.springframework.ai.document.Document;
 import org.springframework.ai.vectorstore.SearchRequest;
 import org.springframework.ai.vectorstore.VectorStore;
 import org.springframework.stereotype.Service;
+import org.springframework.beans.factory.annotation.Autowired;
 
 @Service
 public class ChatService {
@@ -40,6 +41,7 @@ public class ChatService {
     private final VectorStore vectorStore;
     private final ChatClient chatClient;
 
+    @Autowired
     public ChatService(VectorStore vectorStore, ChatClient.Builder chatClientBuilder) {
         this(vectorStore, chatClientBuilder.build());
     }
